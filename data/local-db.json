@@ -1,0 +1,2658 @@
+{
+  "version": 1,
+  "sppgs": [
+    {
+      "id": "11111111-1111-4111-8111-111111111101",
+      "kode_sppg": "sppg-coblong",
+      "nama": "SPPG Kecamatan Coblong",
+      "alamat_kecamatan": "Jl. Ir. H. Juanda, Coblong",
+      "kota": "Bandung",
+      "logo_url": "/images/demo/sppg-coblong.svg",
+      "kontak_email": "coblong@sppg.local",
+      "status_aktif": true,
+      "is_demo": false,
+      "created_at": "2026-12-02T14:20:59.126Z",
+      "updated_at": "2026-12-11T14:20:59.126Z"
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111102",
+      "kode_sppg": "sppg-menteng",
+      "nama": "SPPG Kecamatan Menteng",
+      "alamat_kecamatan": "Jl. Teuku Umar, Menteng",
+      "kota": "Jakarta Pusat",
+      "logo_url": "/images/demo/sppg-coblong.svg",
+      "kontak_email": "menteng@sppg.local",
+      "status_aktif": true,
+      "is_demo": false,
+      "created_at": "2026-12-04T06:20:59.126Z",
+      "updated_at": "2026-12-11T18:20:59.126Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa01",
+      "sppg_id": null,
+      "nama_lengkap": "Administrator VOTE MBG",
+      "email": "admin@mbgvote.local",
+      "password_hash": "scrypt:f3f7eb30b4f7692a8106beef2b14172d:d633c000405b796cc2a6de34beaa214e95d9a0d3d580fafc42bcbf2dfec9293299639eaeb6cb8cef85eb1a076728c9b15b7edd3fe50b9ffa11fdaa68d31a8be8",
+      "role": "platform_admin",
+      "status_aktif": true,
+      "created_at": "2026-12-02T14:20:59.126Z",
+      "updated_at": "2026-12-11T14:20:59.126Z"
+    },
+    {
+      "id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa02",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "nama_lengkap": "Admin SPPG Coblong",
+      "email": "sppg@coblong.local",
+      "password_hash": "scrypt:38a02735a4b6602820c7f808762c922b:8bcfc87a3f5f3f242b9e49642bdd96939c03442d0178b0d73f7cebadae53deb978f0363bf3e1b1daad7513b576ba09aaed27ddc06f3ea2ac1d1c9c283c277c38",
+      "role": "admin_sppg",
+      "status_aktif": true,
+      "created_at": "2026-12-02T14:20:59.126Z",
+      "updated_at": "2026-12-11T14:20:59.126Z"
+    },
+    {
+      "id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa03",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "nama_lengkap": "Tim Dapur Coblong",
+      "email": "dapur@coblong.local",
+      "password_hash": "scrypt:c71e7a449eb244d7b0714700cc0555be:85152c82c7e6623a21e9ade5a998d9c989c6fdd5517808921c783020fa61bf11fef82618d4250241f3f284ead10caeb6a0616c6332aaac9f84a4971e96fc55f8",
+      "role": "admin_sppg",
+      "status_aktif": true,
+      "created_at": "2026-12-04T06:20:59.126Z",
+      "updated_at": "2026-12-11T18:20:59.126Z"
+    }
+  ],
+  "menus": [
+    {
+      "id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "nama": "Nasi Ayam Teriyaki & Tumis Brokoli",
+      "deskripsi": "Nasi putih pulen dengan dada ayam panggang saus teriyaki rendah garam, tumis brokoli wortel, dan jeruk manis.",
+      "kategori": "Paket Lengkap",
+      "foto_url": "/images/demo/ayam-teriyaki.svg",
+      "status_aktif": true,
+      "is_demo": false,
+      "created_at": "2026-12-05T02:20:59.126Z",
+      "updated_at": "2026-12-12T02:20:59.126Z",
+      "menu_gizi": {
+        "id": "g-1",
+        "menu_id": "22222222-2222-4222-8222-222222222201",
+        "sppg_id": "11111111-1111-4111-8111-111111111101",
+        "energi_kkal": 640,
+        "protein_g": 28,
+        "karbohidrat_g": 78,
+        "lemak_g": 18,
+        "serat_g": 6.5,
+        "catatan_gizi": "Memenuhi standar kecukupan gizi anak sekolah."
+      },
+      "menu_bahan": [
+        {
+          "id": "b-1",
+          "menu_id": "22222222-2222-4222-8222-222222222201",
+          "sppg_id": "11111111-1111-4111-8111-111111111101",
+          "nama_bahan": "Beras Putih",
+          "jumlah": 150,
+          "satuan": "gram",
+          "urutan": 1
+        },
+        {
+          "id": "b-2",
+          "menu_id": "22222222-2222-4222-8222-222222222201",
+          "sppg_id": "11111111-1111-4111-8111-111111111101",
+          "nama_bahan": "Dada Ayam Tanpa Tulang",
+          "jumlah": 85,
+          "satuan": "gram",
+          "urutan": 2
+        },
+        {
+          "id": "b-3",
+          "menu_id": "22222222-2222-4222-8222-222222222201",
+          "sppg_id": "11111111-1111-4111-8111-111111111101",
+          "nama_bahan": "Brokoli & Wortel",
+          "jumlah": 70,
+          "satuan": "gram",
+          "urutan": 3
+        }
+      ]
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "nama": "Nasi Ikan Kembung Bakar & Sayur Asem",
+      "deskripsi": "Ikan kembung bakar bumbu kuning kaya omega-3, sayur asem segar, tempe bacem panggang, dan potongan semangka.",
+      "kategori": "Paket Lengkap",
+      "foto_url": "/images/demo/ikan-kembung.svg",
+      "status_aktif": true,
+      "is_demo": false,
+      "created_at": "2026-12-05T22:20:59.126Z",
+      "updated_at": "2026-12-12T02:20:59.126Z",
+      "menu_gizi": {
+        "id": "g-2",
+        "menu_id": "22222222-2222-4222-8222-222222222202",
+        "sppg_id": "11111111-1111-4111-8111-111111111101",
+        "energi_kkal": 610,
+        "protein_g": 29,
+        "karbohidrat_g": 74,
+        "lemak_g": 16,
+        "serat_g": 7,
+        "catatan_gizi": "Tinggi protein hewani dan asam lemak esensial."
+      },
+      "menu_bahan": [
+        {
+          "id": "b-4",
+          "menu_id": "22222222-2222-4222-8222-222222222202",
+          "sppg_id": "11111111-1111-4111-8111-111111111101",
+          "nama_bahan": "Ikan Kembung Segar",
+          "jumlah": 95,
+          "satuan": "gram",
+          "urutan": 1
+        },
+        {
+          "id": "b-5",
+          "menu_id": "22222222-2222-4222-8222-222222222202",
+          "sppg_id": "11111111-1111-4111-8111-111111111101",
+          "nama_bahan": "Tempe Kedelai",
+          "jumlah": 45,
+          "satuan": "gram",
+          "urutan": 2
+        }
+      ]
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "nama": "Nasi Telur Balado Lembut & Sop Sayur",
+      "deskripsi": "Telur ayam rebus bumbu tomat tidak pedas, sop wortel buncis kentang, tahu kukus, dan pisang ambon.",
+      "kategori": "Paket Lengkap",
+      "foto_url": "/images/demo/telur-balado.svg",
+      "status_aktif": true,
+      "is_demo": false,
+      "created_at": "2026-12-06T18:20:59.126Z",
+      "updated_at": "2026-12-12T02:20:59.126Z",
+      "menu_gizi": {
+        "id": "g-3",
+        "menu_id": "22222222-2222-4222-8222-222222222203",
+        "sppg_id": "11111111-1111-4111-8111-111111111101",
+        "energi_kkal": 595,
+        "protein_g": 22,
+        "karbohidrat_g": 76,
+        "lemak_g": 17,
+        "serat_g": 5.8,
+        "catatan_gizi": "Ramah untuk anak usia SD kelas awal."
+      },
+      "menu_bahan": [
+        {
+          "id": "b-6",
+          "menu_id": "22222222-2222-4222-8222-222222222203",
+          "sppg_id": "11111111-1111-4111-8111-111111111101",
+          "nama_bahan": "Telur Ayam",
+          "jumlah": 1,
+          "satuan": "butir",
+          "urutan": 1
+        },
+        {
+          "id": "b-7",
+          "menu_id": "22222222-2222-4222-8222-222222222203",
+          "sppg_id": "11111111-1111-4111-8111-111111111101",
+          "nama_bahan": "Wortel & Buncis",
+          "jumlah": 80,
+          "satuan": "gram",
+          "urutan": 2
+        }
+      ]
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222204",
+      "sppg_id": "11111111-1111-4111-8111-111111111102",
+      "nama": "Nasi Semur Daging Sapi & Capcay",
+      "deskripsi": "Daging sapi has dalam empuk bumbu semur manis dengan capcay sayuran segar.",
+      "kategori": "Paket Lengkap",
+      "foto_url": "/images/demo/ayam-teriyaki.svg",
+      "status_aktif": true,
+      "is_demo": false,
+      "created_at": "2026-12-07T14:20:59.126Z",
+      "updated_at": "2026-12-12T04:20:59.126Z",
+      "menu_gizi": null,
+      "menu_bahan": []
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222205",
+      "sppg_id": "11111111-1111-4111-8111-111111111102",
+      "nama": "Nasi Ayam Kecap & Tumis Kacang Panjang",
+      "deskripsi": "Ayam suwir bumbu kecap manis gurih tidak pedas, tumis kacang panjang wortel, telur dadar iris, dan buah jeruk.",
+      "kategori": "Paket Lengkap",
+      "foto_url": "/images/demo/ayam-teriyaki.svg",
+      "status_aktif": true,
+      "is_demo": false,
+      "created_at": "2026-12-13T10:00:00.000Z",
+      "updated_at": "2026-12-13T10:00:00.000Z",
+      "menu_gizi": {
+        "id": "g-5",
+        "menu_id": "22222222-2222-4222-8222-222222222205",
+        "sppg_id": "11111111-1111-4111-8111-111111111102",
+        "energi_kkal": 625,
+        "protein_g": 26,
+        "karbohidrat_g": 75,
+        "lemak_g": 19,
+        "serat_g": 6.2,
+        "catatan_gizi": "Paket pendamping Nasi Semur Daging Sapi untuk uji voting SPPG Menteng."
+      },
+      "menu_bahan": [
+        {
+          "id": "b-7",
+          "menu_id": "22222222-2222-4222-8222-222222222205",
+          "sppg_id": "11111111-1111-4111-8111-111111111102",
+          "nama_bahan": "Dada Ayam Tanpa Tulang",
+          "jumlah": 85,
+          "satuan": "gram",
+          "urutan": 1
+        },
+        {
+          "id": "b-8",
+          "menu_id": "22222222-2222-4222-8222-222222222205",
+          "sppg_id": "11111111-1111-4111-8111-111111111102",
+          "nama_bahan": "Kacang Panjang & Wortel",
+          "jumlah": 70,
+          "satuan": "gram",
+          "urutan": 2
+        }
+      ]
+    }
+  ],
+  "periodes": [
+    {
+      "id": "5c8af2d5-d176-4b42-b2e4-b742197e512c",
+      "sppg_id": "11111111-1111-4111-8111-111111111102",
+      "judul": "Tes Voting SPPG Menteng",
+      "deskripsi": "Periode tes untuk memverifikasi alur voting Menteng dengan 2 menu kandidat.",
+      "slug_publik": "tes-voting-menteng",
+      "waktu_mulai": "2026-12-13T00:00:00+07:00",
+      "waktu_selesai": "2026-12-20T23:59:59+07:00",
+      "mode_akses": "publik",
+      "status": "aktif",
+      "is_demo": false,
+      "created_by": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa01",
+      "created_at": "2026-12-13T16:37:18.725Z",
+      "updated_at": "2026-12-13T16:49:46.149Z"
+    },
+    {
+      "id": "33333333-3333-4333-8333-333333333301",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "judul": "Pemilihan Menu Makan Bergizi Pekan Depan",
+      "deskripsi": "Pilih satu paket menu favorit yang akan diprioritaskan pada jadwal penyajian pekan depan di wilayah SPPG Kecamatan Coblong.",
+      "slug_publik": "pilihan-menu-pekan-depan",
+      "waktu_mulai": "2026-12-10T14:20:59.126Z",
+      "waktu_selesai": "2026-12-19T14:20:59.126Z",
+      "status": "aktif",
+      "mode_akses": "publik",
+      "is_demo": false,
+      "created_by": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa02",
+      "created_at": "2026-12-09T14:20:59.126Z",
+      "updated_at": "2026-12-10T14:20:59.126Z"
+    },
+    {
+      "id": "33333333-3333-4333-8333-333333333302",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "judul": "Jajak Pendapat Menu Akhir Bulan",
+      "deskripsi": "Periode sebelumnya untuk pratinjau hasil dan ekspor laporan.",
+      "slug_publik": "menu-akhir-bulan-coblong",
+      "waktu_mulai": "2026-11-27T14:20:59.126Z",
+      "waktu_selesai": "2026-12-07T14:20:59.126Z",
+      "status": "selesai",
+      "mode_akses": "token",
+      "is_demo": false,
+      "created_by": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa02",
+      "created_at": "2026-11-26T18:20:59.126Z",
+      "updated_at": "2026-12-07T14:20:59.126Z"
+    }
+  ],
+  "periodeMenus": [
+    {
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "urutan": 1
+    },
+    {
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "urutan": 2
+    },
+    {
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "urutan": 3
+    },
+    {
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "urutan": 1
+    },
+    {
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "urutan": 2
+    },
+    {
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "urutan": 3
+    },
+    {
+      "periode_id": "5c8af2d5-d176-4b42-b2e4-b742197e512c",
+      "menu_id": "22222222-2222-4222-8222-222222222204",
+      "sppg_id": "11111111-1111-4111-8111-111111111102",
+      "urutan": 1
+    },
+    {
+      "periode_id": "5c8af2d5-d176-4b42-b2e4-b742197e512c",
+      "menu_id": "22222222-2222-4222-8222-222222222205",
+      "sppg_id": "11111111-1111-4111-8111-111111111102",
+      "urutan": 2
+    }
+  ],
+  "kodeAkses": [
+    {
+      "id": "a26318c2-efbd-457b-b52a-04b8e09800f7",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "token_hash": "3534653726cbaafb74f4a9649ead695e2d8dcfa74f44175b0ce2f716ef563d83",
+      "label_penerima": "Penerima #1",
+      "status_terpakai": false,
+      "waktu_terpakai": null,
+      "aktif": true,
+      "created_at": "2026-12-10T14:20:59.126Z"
+    },
+    {
+      "id": "92340fc1-68d8-45d2-bd76-0e8d5f3843af",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "token_hash": "f01104032bf5f58c382745c163c163e24ff08b4753f7a269afb2ebc158b4c00b",
+      "label_penerima": "Penerima #2",
+      "status_terpakai": false,
+      "waktu_terpakai": null,
+      "aktif": true,
+      "created_at": "2026-12-10T14:20:59.126Z"
+    },
+    {
+      "id": "e116f7de-dda8-44fd-acb3-28429e627348",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "token_hash": "aa4bf3660dd731432508abc7dfdbcd50b8129b9df0cc525a86a92ada2b80181d",
+      "label_penerima": "Penerima #3",
+      "status_terpakai": false,
+      "waktu_terpakai": null,
+      "aktif": true,
+      "created_at": "2026-12-10T14:20:59.126Z"
+    }
+  ],
+  "suara": [
+    {
+      "id": "6742da5a-8251-4428-92cd-ea9ebdd4b096",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "8e02957d14d2980c06ac7536e8187b9b56ab6f8858f046fb2a9a014aa6c2f323",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "07f32db5-c547-45c2-b91d-1369fba17a8c",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "824498924b411fffa822fbc19ba75e7c287fb77b53f60163a2329d5a3b54385d",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "cc60d4ba-a497-4e3c-80b6-963a468b49ca",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "2f41dd557f2a7b962ac0461a3ca5d59485a9f6b5c623732184ac8865636d93e5",
+      "waktu_suara": "2026-12-12T12:20:59.126Z"
+    },
+    {
+      "id": "b3f537f2-8280-498a-8f22-8e1cb3b6398f",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "3504b0a8ad455c692c5ec70f42d658f20de7fcc43212e07d92ed4fb5f4d616c9",
+      "waktu_suara": "2026-12-12T11:20:59.126Z"
+    },
+    {
+      "id": "809eb353-7184-43a4-9dca-734cf5eb4112",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "f5c6003238d4d331c01cf2c73c1b20a682ad7ce8b63df9166608b8d186287db9",
+      "waktu_suara": "2026-12-12T10:20:59.126Z"
+    },
+    {
+      "id": "317dd219-f407-4a2a-ac4c-0773140bcad3",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "38e43e981472af0dd54e8863b32731842399d069a42c975d39863b4215d66902",
+      "waktu_suara": "2026-12-12T09:20:59.126Z"
+    },
+    {
+      "id": "cf1ce27c-552a-4ac0-9c75-b12dc2403227",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "d377f974f5cc8a99b93774def662742cf86b6e24e62bc68d2d8f3dcde168aa88",
+      "waktu_suara": "2026-12-12T08:20:59.126Z"
+    },
+    {
+      "id": "8590d31d-9c43-4513-b8da-4f2ccc497bee",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "c0a57ebe6f3c6634f524039359824387047cc30cc244b495d1751f5e9b5a39a2",
+      "waktu_suara": "2026-12-12T07:20:59.126Z"
+    },
+    {
+      "id": "df6e848c-addd-4bdf-bf52-6b215735cb00",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "6a2639875568414b150064637c29b2a5142d9d7c98207b88ed8e1acea476fb45",
+      "waktu_suara": "2026-12-12T06:20:59.126Z"
+    },
+    {
+      "id": "9b10d386-8cfb-4b19-85e1-88022ca6891c",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "0507e31f549b02f546153a049ffda40ab18882b1c9eb82959c69c0e7362dd5c1",
+      "waktu_suara": "2026-12-12T05:20:59.126Z"
+    },
+    {
+      "id": "3ecf9199-a01a-41c6-8cf5-e14dfc44211b",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "a4cfa3de7d0045a7145135a49a17db5cbc76f1ff90d038bb42829451adf02a5d",
+      "waktu_suara": "2026-12-12T04:20:59.126Z"
+    },
+    {
+      "id": "2aceb1ec-be75-4e4f-bac2-af52510d5086",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "a58c96c4a4c7d3b1d15c2a7f6201744584a4855f709f819941979aeae4e9d6d5",
+      "waktu_suara": "2026-12-12T03:20:59.126Z"
+    },
+    {
+      "id": "c78aa2a7-47f9-4aac-abbb-ecd9e812a969",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "3fed3fb8fff5c107329ef8fd02546b7efceef7e912475596b8c076b66167b144",
+      "waktu_suara": "2026-12-12T02:20:59.126Z"
+    },
+    {
+      "id": "8147ae57-445c-40db-a51f-803b0d8797fd",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "5fec183b761559c7cdbbe18504f01a82f1fe5d9ae713f4638e0c3af352409d02",
+      "waktu_suara": "2026-12-12T01:20:59.126Z"
+    },
+    {
+      "id": "3eba51b4-517e-4f5e-8a5c-984205f10328",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "0e05c8773d3d3289469a83b0bee7ff4c1ccc40c5acc56fdc584dfd5a4648b12e",
+      "waktu_suara": "2026-12-12T00:20:59.126Z"
+    },
+    {
+      "id": "0d34e515-5f93-47e3-ab53-db60a6c1f773",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "4e31f354c33c8f3a39d8e213a376560efeb3b94b4d0921a8977125b90fd921db",
+      "waktu_suara": "2026-12-11T23:20:59.126Z"
+    },
+    {
+      "id": "1ff1dbb9-f354-4a85-a8a3-12a85f51a623",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "2f736ef4d08a4f2c790c4e1462a0db254910ae27186867f75acf9e0ab5fc78c0",
+      "waktu_suara": "2026-12-11T22:20:59.126Z"
+    },
+    {
+      "id": "6db50ab9-74b2-477e-99b8-562515706f0a",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "dcbb4a1acdfd0333a401b047887d18a52b26555116867375bd4b9f11011c5cd5",
+      "waktu_suara": "2026-12-11T21:20:59.126Z"
+    },
+    {
+      "id": "c6e00528-0893-4a4a-a81d-faa2bf2a76a8",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "5b163dfe113223e852758d31d5e6210f51da0b6db075585a9b7daf50f3db8690",
+      "waktu_suara": "2026-12-11T20:20:59.126Z"
+    },
+    {
+      "id": "3e5cbdfe-2a6e-4334-94bb-c9394a8425c6",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "2e252dd7471e2749fa827a8a2cb4dc82df1f9c57c3914176dc2736ea862082e2",
+      "waktu_suara": "2026-12-11T19:20:59.126Z"
+    },
+    {
+      "id": "9a0a2674-0ebc-4020-83bb-435d8c672d03",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "90e1141a11780e8214b5545e50000e52f684aad79e93038d6026347d1f278648",
+      "waktu_suara": "2026-12-11T18:20:59.126Z"
+    },
+    {
+      "id": "7672da20-4cdf-4400-9d99-234e36ffb42d",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "f81859777d49666ace9983f858fe0584e54f703b88d6e2dfebda72b22b805af1",
+      "waktu_suara": "2026-12-11T17:20:59.126Z"
+    },
+    {
+      "id": "f92e70d4-5442-4e16-90a4-8ec8ba5894de",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "480b019cf8a8816540d820f3e0840b124d851726e8ed38369849eb3eb76ca06e",
+      "waktu_suara": "2026-12-11T16:20:59.126Z"
+    },
+    {
+      "id": "e8b7a2a2-ac6b-4572-97aa-ca95859f0119",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "baeb00ae7824f52f8d04526c7e061ef33f468b4ce9c522ab51b6170b62da7927",
+      "waktu_suara": "2026-12-11T15:20:59.126Z"
+    },
+    {
+      "id": "bb641d3a-fd22-4c5e-8a78-6ac2444a310d",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "e4a8cb8cbd9a118dd201de2eae32e83a6430d2d98678737b331e83d431ee928e",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "33215bd0-43d7-4673-834b-ad2115ed3383",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "48977ede3d9e3f0ec3478903b6f5ce44eef9f077394f92ded2236932527acf9e",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "16662eb0-1128-47f1-9a57-9f41ee8e757d",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "7d55fed980391621776b63d79004f195ee4b7d47ba56f14ae228d8acab014990",
+      "waktu_suara": "2026-12-12T12:20:59.126Z"
+    },
+    {
+      "id": "1bcb0ce7-511c-4af4-af71-2a42689d35c7",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "f781ed7b25e0c9f61820811622b779d67e7ab46e63b7a836a02dba7d1b99a8d1",
+      "waktu_suara": "2026-12-12T11:20:59.126Z"
+    },
+    {
+      "id": "34c45467-e038-4d0f-aa60-4e2f6c00d218",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "37c9c74a154234435ed02da670379efeec3f5cd8ba612ef0f8a3cd768df137f0",
+      "waktu_suara": "2026-12-12T10:20:59.126Z"
+    },
+    {
+      "id": "5075bdc5-93f7-4155-9527-68719d1129da",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "7e44db750eae04b44c60071a165d763047133e68d20836c2c15b0202e27641ed",
+      "waktu_suara": "2026-12-12T09:20:59.126Z"
+    },
+    {
+      "id": "3f1f022c-b026-461f-bdc1-4cfdfbfaa161",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "9bde702c6eebd1b8c6f606d8ba67a3a16378776775ece20dcbad682fa2013e20",
+      "waktu_suara": "2026-12-12T08:20:59.126Z"
+    },
+    {
+      "id": "af899418-9c4b-4597-b649-dc38f9b6cf49",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "c4609940c0e2fece18fdf0df1000b31891c9eb1a71a5ea422209d7f5898edf99",
+      "waktu_suara": "2026-12-12T07:20:59.126Z"
+    },
+    {
+      "id": "7c200909-db64-42c4-847d-3c3ea24e5f5c",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "d6481dcb2fc23d91edec9c0c8edbe8ae15c7eeb03305ec6221fe0d889a0111ec",
+      "waktu_suara": "2026-12-12T06:20:59.126Z"
+    },
+    {
+      "id": "37c9f6f6-3811-4067-a00d-0d8ea5030c71",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "656c43a65a673d6abe29eda586dacdd42b2668879a945aead870e1a9258640e4",
+      "waktu_suara": "2026-12-12T05:20:59.126Z"
+    },
+    {
+      "id": "16b0b2fe-68ef-44e5-beec-a28d01f2c30d",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "35f8e9c9cc104f3330bdb578d5595f1c4654420fc014bc1890c7829950dd4712",
+      "waktu_suara": "2026-12-12T04:20:59.126Z"
+    },
+    {
+      "id": "e197e370-0884-478b-a9e0-331a6839ba6c",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "5c035cbb3dfea5a4f5aa51edd0a7b48e4febe2e3e0cf9968d4324eb6ea7596ca",
+      "waktu_suara": "2026-12-12T03:20:59.126Z"
+    },
+    {
+      "id": "fc9813c6-b047-4364-9f3d-7834ff8c72e6",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "b0202d9bcb4aab0dbd87ea7f1270096df8189134068a803405a48a90a29ddf2e",
+      "waktu_suara": "2026-12-12T02:20:59.126Z"
+    },
+    {
+      "id": "f2b4f5c9-4435-4047-a424-82e007b4b9f1",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "9db8232d79d06ee107be078404ed88b33d86b9f3eca2cdd67804b311c2dad568",
+      "waktu_suara": "2026-12-12T01:20:59.126Z"
+    },
+    {
+      "id": "8d7aa7b2-9c52-4618-a35e-e835ec0b7ca5",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "5b19dc21886192d85b32996bdc6356464aa17e6e67b67915777d9215b6e985e1",
+      "waktu_suara": "2026-12-12T00:20:59.126Z"
+    },
+    {
+      "id": "f3cfde37-2845-4060-8799-d42795d79c4b",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "2ef06ecf44855eb41473ed7bf65dd90ef180e99fa3fd43048f5bfad49de0e080",
+      "waktu_suara": "2026-12-11T23:20:59.126Z"
+    },
+    {
+      "id": "b1bfb939-0f1e-4b97-abae-f5ac8224c314",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "eb14c13868b349383adbbed9060df70ff2052daedb10d40af0b659466899fde5",
+      "waktu_suara": "2026-12-11T22:20:59.126Z"
+    },
+    {
+      "id": "55ce762e-3cf5-4c9d-92be-9bfc390fd330",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "e4dbf66767079f34ab32b7d7ba0f926449c81ed609f92940cce603daec386507",
+      "waktu_suara": "2026-12-11T21:20:59.126Z"
+    },
+    {
+      "id": "1b8962e3-b41e-4c89-95c1-0ecf8a7d33ff",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "c5f58dc7cbd89b2694313c6725358d4db09d91a1dcf089508079d38808068c18",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "fd4ff927-3510-44b1-bbbd-69e5bf91ff3b",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "611f66aa54fd85f42bbdd04b10888ccffaf0fe45609b2a447ee56e01f8ff7b67",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "a021ceb8-f2a7-486d-81cc-b2b722d2b106",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "0037abf9cd71c20ff8d439b5868717185fb92feaa05900fc5100f72eab6b9914",
+      "waktu_suara": "2026-12-12T12:20:59.126Z"
+    },
+    {
+      "id": "8f86eae5-07bd-4dfc-888f-db9c9536ef12",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "c7ac9ab5116743f822979b8685db1b1e25f5c8e187c3d6877d2462ca2f324c32",
+      "waktu_suara": "2026-12-12T11:20:59.126Z"
+    },
+    {
+      "id": "5d1d71d1-0b87-48a2-b237-fcb21e8a24f7",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "dbba7e02942db979cea10b566bf1a2c69c70503870ff330f6c2ae348fe7a5ae6",
+      "waktu_suara": "2026-12-12T10:20:59.126Z"
+    },
+    {
+      "id": "438eba29-bd96-4bc0-b832-0caba6475dd9",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "d8a2ba9340165c453642147a6baa6c4fd8e4fd838379171159c9fea2f339f41c",
+      "waktu_suara": "2026-12-12T09:20:59.126Z"
+    },
+    {
+      "id": "d398e59b-6e23-4e8f-bc81-9b4b7a7bfff2",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "25383955b47663aa4e1815c3496faff56afbc1aea9ac2a925d9a7600354fddff",
+      "waktu_suara": "2026-12-12T08:20:59.126Z"
+    },
+    {
+      "id": "1eb6a4c4-0c6d-4684-9034-79ee5979cb22",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "9984c394e7b420fe29790e80a85a7d712ae6f9756574f8786f14aa9620ab99f2",
+      "waktu_suara": "2026-12-12T07:20:59.126Z"
+    },
+    {
+      "id": "7c87d1b1-96d9-43db-916d-258ef0d03345",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "a532276fd5c9be0f1e5743adc29d70f83e29ca3030a28184d34e14e63cfdbd7d",
+      "waktu_suara": "2026-12-12T06:20:59.126Z"
+    },
+    {
+      "id": "7d14e976-a77c-41af-bf30-9dd1fb532cc4",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "af224fc2e9ccbe467fdc36c3ea855682e7a483f5d6e19071e7325642acfa91e1",
+      "waktu_suara": "2026-12-12T05:20:59.126Z"
+    },
+    {
+      "id": "8b117725-a4bd-4b97-a124-0dd0fafac767",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "ff5499ad205c50d777b35a7b82fdab9531786d5f72bd3382363e16c50030b76a",
+      "waktu_suara": "2026-12-12T04:20:59.126Z"
+    },
+    {
+      "id": "d7e7a089-4e87-455e-a11c-e751c728fe25",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "77559d5ec16a718dce94540b3a197815d15842e0575961192ec64b1a869e88b5",
+      "waktu_suara": "2026-12-12T03:20:59.126Z"
+    },
+    {
+      "id": "3d476654-f28c-4bbb-8d90-90cbbf69266e",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "7a98aa2eb4325aef2f777611318f744b11949b088a3d425c738b0373115ea546",
+      "waktu_suara": "2026-12-12T02:20:59.126Z"
+    },
+    {
+      "id": "2d206fd9-1bb6-44b8-8fe2-9b2741cc4e75",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "bb545130af6d08400cffa3525e4aaef244a49c195cfd9b0a26f2a26287646f09",
+      "waktu_suara": "2026-12-12T01:20:59.126Z"
+    },
+    {
+      "id": "6f8aee31-775c-4b94-9ec0-8767a706a7d7",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "2aeaafaae386ac942d6aa8b9d0a36b685c6a5f33cc5acee297db51be1e64f988",
+      "waktu_suara": "2026-12-12T00:20:59.126Z"
+    },
+    {
+      "id": "3fa6a718-8207-41d1-b701-68c0322302c6",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "664c1c866c26b2bcfe0c41939253d403192fe49488f2d7f76c54394a3ff357e6",
+      "waktu_suara": "2026-12-11T23:20:59.126Z"
+    },
+    {
+      "id": "3892fe89-d812-42e1-8d20-1413b3fc5781",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "5219d750e8a79434bc67ac783a63b1a6bba4ac42d13965512ab7ce15f0cde7d4",
+      "waktu_suara": "2026-12-11T22:20:59.126Z"
+    },
+    {
+      "id": "da4aefeb-19ec-47a3-ac5a-3052337b1a45",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "e9fdbde0b56ec8f4287dc4d3f89ceff932ba62a6b09582bb1dcf4338343526e3",
+      "waktu_suara": "2026-12-11T21:20:59.126Z"
+    },
+    {
+      "id": "cc2900bf-b669-4ee0-b1a4-74dee3b79703",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "675bd61ab72cb7f78257f760abf93e753c7a7e45871d0d78ac1d5521851ea578",
+      "waktu_suara": "2026-12-11T20:20:59.126Z"
+    },
+    {
+      "id": "ed29f0ab-0bd9-48b9-ba74-cf7a29270ce4",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "4a28ff149abc9cc4cd4e2836d251ba6e1a69d21da44e1409346c27c4503c916a",
+      "waktu_suara": "2026-12-11T19:20:59.126Z"
+    },
+    {
+      "id": "241f8836-89e0-4740-b4d7-2ef0142e0179",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "3f9282f17eaed8ab461c357be41a8bb23140aafc04a6719a6bf6bd576468342f",
+      "waktu_suara": "2026-12-11T18:20:59.126Z"
+    },
+    {
+      "id": "a0aae138-872e-4280-8978-61478628ce3d",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "205e82d76f76f7859811fc70426b4e037445fd467bff437aecbf2ff7869b96db",
+      "waktu_suara": "2026-12-11T17:20:59.126Z"
+    },
+    {
+      "id": "27289b76-7f58-48da-8aae-a120a2f35dae",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "794f3e8ba2795545323336ae421a0063e14ec5282c21cc11b148d1beabad037a",
+      "waktu_suara": "2026-12-11T16:20:59.126Z"
+    },
+    {
+      "id": "b9541204-72c5-4dcc-a903-4a2f11cfe355",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "3f3696490bd866642cf60a000ac2e3e5d99ca4729dbcce1a4641d8f433dd173c",
+      "waktu_suara": "2026-12-11T15:20:59.126Z"
+    },
+    {
+      "id": "4b8a03a6-657e-43e1-b40b-9f748af612f1",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "584468f78130725e40a86ee3c75fd9f9e1857270ecd36d2306d0d456ec4de4c5",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "f3b49933-7e72-4fc4-a304-2a3d13a218e1",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "c7fd3a465acffdc118eaa78f7af7a9a2b0131632e151fff82e009b52b4a66164",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "d126b67b-c07e-44dd-8ee5-3c175d87cd44",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "43026831a7ba045ccaf0951e1dce100f89025c6262a648e7401db697df3311e2",
+      "waktu_suara": "2026-12-12T12:20:59.126Z"
+    },
+    {
+      "id": "f8c3d38b-5b3b-4a9b-9132-2ec6f9c7267b",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "e94bb60c3ea3079fa5c78da9d67591dff872995f0073f8fe9d5d19ca129be3d4",
+      "waktu_suara": "2026-12-12T11:20:59.126Z"
+    },
+    {
+      "id": "6da17a3f-9d11-4584-98f3-ebbe70b7d4c5",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "ca3374cbf182bd440c486ce808a2e8aeb62398e51cbcf38ff91a06f681ad8a17",
+      "waktu_suara": "2026-12-12T10:20:59.126Z"
+    },
+    {
+      "id": "edb706db-ff1b-403b-bc82-6d9195396a03",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "9bb1f4654a66ab5d7f0d91763a3cb5e274cd7d9cefaa0e3e948eb44fa11696e0",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "c79a9aaa-2cf7-4ca6-afdb-a3402c898990",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "cca3130106b6cf1da0886398afb34acab2309b5544809a11bd7dcd896e9f6117",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "3e379736-6ed0-482b-b69e-0d3469a267d5",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "e3cea29855b77ee884791645a6ca4cccb5225c9e94d8f34cc3b43234a4d3d3b7",
+      "waktu_suara": "2026-12-12T12:20:59.126Z"
+    },
+    {
+      "id": "a11f7e1d-95cf-4f82-9b84-c2231c9eeb72",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "757e801a170b1e8be4be8d6a58bf5ef851587995df28ab968d634927c39f851c",
+      "waktu_suara": "2026-12-12T11:20:59.126Z"
+    },
+    {
+      "id": "0855d835-4a57-4dea-b59a-b92dffe15721",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "4754c48ead73fd5e3d3de5d72ad9d251801b9caad3d8e26e4e64ff5d0870b745",
+      "waktu_suara": "2026-12-12T10:20:59.126Z"
+    },
+    {
+      "id": "9db96717-af25-4770-9b71-8dbb4ddf3b08",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "ebd5ba4f6acf64eb0b3419a7f3a7c9669aadcd7654b9046f406b030b3e412837",
+      "waktu_suara": "2026-12-12T09:20:59.126Z"
+    },
+    {
+      "id": "b762427e-9fc3-4915-ba4d-c16060c7ea3e",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "80ec8607a27567e544ab4ffd318b9817f33d5b17ab37c5c9c9d6020d7fb04b71",
+      "waktu_suara": "2026-12-12T08:20:59.126Z"
+    },
+    {
+      "id": "ff68843e-140f-40aa-903f-d680a28788a1",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "2f521425380b0e39f2fc646a5ae1e4290b65402a22baa88b211800ff1dbae74f",
+      "waktu_suara": "2026-12-12T07:20:59.126Z"
+    },
+    {
+      "id": "aa94630f-cdd0-4e88-b400-2df326af63df",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "412033c24caea29d5daf20507e0c2444ab9c8c64a6e7d14c648b4806e3472e82",
+      "waktu_suara": "2026-12-12T06:20:59.126Z"
+    },
+    {
+      "id": "18a928c5-347a-4fa9-b3c1-b476542575df",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "7c11f0f800210a41ed8bfa3208c02eaa7380dc5d7238300f4c7833a37d9632b6",
+      "waktu_suara": "2026-12-12T05:20:59.126Z"
+    },
+    {
+      "id": "1676c752-fb8d-4124-9e8d-b1a05895ccbf",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "433ed295b16857e0e08d900bdd30a62e8214e9cc29b983675f5b55a0ade0b3b9",
+      "waktu_suara": "2026-12-12T04:20:59.126Z"
+    },
+    {
+      "id": "2887ae0d-77cb-4144-9684-a5b6fd1334ed",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "c2f79a736fede236fa9c1621f27e05b05548fb2283c0689d6f30641b8fd57af1",
+      "waktu_suara": "2026-12-12T03:20:59.126Z"
+    },
+    {
+      "id": "1957d604-0cd9-45b2-ba80-9572bca79034",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "dbf29ba3e44e39e521735a2de3381319ca8b86ada5e65792c7ae8e5afd6baef1",
+      "waktu_suara": "2026-12-12T02:20:59.126Z"
+    },
+    {
+      "id": "7901ea57-301f-4fc2-9ebb-52e05f7bcc1c",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "9ce5ed5028e87285632cc3f330e94027bb9c35d7dbd0c15ab9db16b353f1b778",
+      "waktu_suara": "2026-12-12T01:20:59.126Z"
+    },
+    {
+      "id": "20829965-7cfb-41be-b445-727344e61110",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "f5fd5e46d0d6eaa850f15ca6e389bb7cdcd1c69902120ff7e357dee2b14c7503",
+      "waktu_suara": "2026-12-12T00:20:59.126Z"
+    },
+    {
+      "id": "33730576-0c6e-4afa-8a29-7d26b119b91f",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "cd5a4565e8a58fcfa300c75faeeabe93bc4051b3a6a67de14be0ddc39156279e",
+      "waktu_suara": "2026-12-11T23:20:59.126Z"
+    },
+    {
+      "id": "2f23d84b-c26a-4443-a1f0-ab7291c6bd0e",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "a66da14608b16cfdf35c8d970dd730e475d0a6e13bbac0a56b8f3831ec13f31d",
+      "waktu_suara": "2026-12-11T22:20:59.126Z"
+    },
+    {
+      "id": "98dea9c5-3b03-4e0a-a922-8c630aa1f5ba",
+      "periode_id": "33333333-3333-4333-8333-333333333301",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "0b6b876785c183ca83549801a1d108318ff35bc43007bd9b41e15c421c7a9034",
+      "waktu_suara": "2026-12-11T21:20:59.126Z"
+    },
+    {
+      "id": "86621bde-00b3-4cd3-aaba-fd06f66eeab1",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "a9d1b490c897739fed734d0e1d4af1653798792e7b784c75815736d12b4c1ff8",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "5016d312-a730-496e-af4a-528bbe74cc24",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "9b149b4e7e4acccb6bde2a2460ac3e0fe51c3713f66e587c4874dde584379447",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "63e678ea-a6d7-4253-8e93-e5b07b26cf48",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "76062d69d2dac7f6ed8aab4b5d8321dd31e28b1d30b634354b8cb572d2e000e2",
+      "waktu_suara": "2026-12-12T12:20:59.126Z"
+    },
+    {
+      "id": "63450f87-b41e-420a-97f1-bec416038cd9",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "bea37b0878c951d1744a74b287c35f8a272a08a10c7f95118549f1f688cac38f",
+      "waktu_suara": "2026-12-12T11:20:59.126Z"
+    },
+    {
+      "id": "edb2c2b9-d028-4825-a2dd-f4f70e6eac1e",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "468a7b978105ec716ffad70b12645c169ae5759cff2c739a95429a59e6b6780a",
+      "waktu_suara": "2026-12-12T10:20:59.126Z"
+    },
+    {
+      "id": "ca40a658-d501-4a71-a412-59dc0e0b9960",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "78844510bd5a9d3a4ed1c76f8bd4b5c811d995fcd819b138dd864ba8064333b3",
+      "waktu_suara": "2026-12-12T09:20:59.126Z"
+    },
+    {
+      "id": "84637f61-e01f-4ab8-9c65-692298c8f334",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "79ba498bbdbcee35a3548a49bd9de52c32510000340951dc7213f1c499e99a68",
+      "waktu_suara": "2026-12-12T08:20:59.126Z"
+    },
+    {
+      "id": "e5ea84c1-4f55-41dc-b2e2-70080bb7fb31",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "5f1ca53c0450e2ee264f41c7e68fe7989ff3afed7e769cb525a95acc13bde600",
+      "waktu_suara": "2026-12-12T07:20:59.126Z"
+    },
+    {
+      "id": "81205c99-db41-4f57-bd8c-7c8f01c2b3bd",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "c700b520b17dc90f0c82f07246581e3bc236484ef1d87abe0bbd01fab78fd66f",
+      "waktu_suara": "2026-12-12T06:20:59.126Z"
+    },
+    {
+      "id": "5c292b79-1f2f-42c3-8488-36e9e3175712",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "f0e560b0ba0f47b7020fa4b5cb81f88f3c9621556def4e5fae63a24ee36d061f",
+      "waktu_suara": "2026-12-12T05:20:59.126Z"
+    },
+    {
+      "id": "d063cded-dce4-4f07-9a62-7dd9de15d0e4",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "62504abb577c4e39607ffc362fc53305cc4debe7b8ee1b430bb817f6e84735c7",
+      "waktu_suara": "2026-12-12T04:20:59.126Z"
+    },
+    {
+      "id": "09ca58c7-0f9e-4e84-a92a-9f33e57cd30c",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "c28eb3e8ef9670e78401ff543f6cdbba82afc78bf842409f9e61ff213713377a",
+      "waktu_suara": "2026-12-12T03:20:59.126Z"
+    },
+    {
+      "id": "6f0cb0c4-067f-402d-bb67-63086f88eaa1",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "07decb21987ef01d480933b2399877a563848a80a738100068e4704373c450d5",
+      "waktu_suara": "2026-12-12T02:20:59.126Z"
+    },
+    {
+      "id": "7208af21-5289-4b38-bb77-0afa77e77fb7",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "dc0aff556eec7b26dd43210f9457ba23617d33e6c0c17d8f85e917b11415e717",
+      "waktu_suara": "2026-12-12T01:20:59.126Z"
+    },
+    {
+      "id": "d1593fa0-6712-49d3-a471-bbf76c17e33e",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "67762c56cf51b68986b81cc68e02889a5ba8ace46b29eb293984d25c61176cb1",
+      "waktu_suara": "2026-12-12T00:20:59.126Z"
+    },
+    {
+      "id": "bcc07fdb-7038-44e1-88b8-d2aaacbac5ad",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "25b2b062e44d8d181076851053979a707e25a2c84133786088a8c51a4ad5f509",
+      "waktu_suara": "2026-12-11T23:20:59.126Z"
+    },
+    {
+      "id": "8542d5bc-48b4-46f9-bbc9-44acf1527da6",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "b62f4fd1dfa84bb88a849111a382e9bbe07b65ccc961d15f0ba50e5666308c60",
+      "waktu_suara": "2026-12-11T22:20:59.126Z"
+    },
+    {
+      "id": "28877575-ff9d-474d-9d40-40158c15d308",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "c3c1cfd48f6edf9da358f5a1eb0dd9bd883bba6f5abdd7bfb1ff172eafb137fe",
+      "waktu_suara": "2026-12-11T21:20:59.126Z"
+    },
+    {
+      "id": "cd3cc443-4534-41a5-8046-b0060f4b0e58",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "232422d0bd11033d6a607ed5c1429f4ec11ce68c56419207a22e742f27502c5e",
+      "waktu_suara": "2026-12-11T20:20:59.126Z"
+    },
+    {
+      "id": "128f20b7-821f-4188-8e04-de864d12823d",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "56cfda6c070aa7523b7ec1e780882de7f27a60a79b3ac27b73f34cb3728163a1",
+      "waktu_suara": "2026-12-11T19:20:59.126Z"
+    },
+    {
+      "id": "3bc17005-8056-49c9-befb-ede54ac24980",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "95974fe268c612110d7f144acbfc758a2db2d02717637aa58c1109ecd122ab4b",
+      "waktu_suara": "2026-12-11T18:20:59.126Z"
+    },
+    {
+      "id": "fce8cd55-6086-4819-98e5-a3c84b9aa429",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "46e3fd92a3ec0f736bf86596e61baf2edd9b7c4f81a40b709a610ea20e0a1b78",
+      "waktu_suara": "2026-12-11T17:20:59.126Z"
+    },
+    {
+      "id": "7e931cb4-4f21-4b8c-960c-bc96eedecc79",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "a9fcd1e89eacea981aa104f8ca38bb653f7e9d7222d741a9afadfe02b383c2c5",
+      "waktu_suara": "2026-12-11T16:20:59.126Z"
+    },
+    {
+      "id": "91c36511-687a-4706-bf1f-4d4225c88371",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "62246f6012f3dd527961b73b0926e9dabf51986847f017d8410f9b29653e2f89",
+      "waktu_suara": "2026-12-11T15:20:59.126Z"
+    },
+    {
+      "id": "0e497c06-edc7-4229-9413-fbe2a86b58ed",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "6e33dd61f15c52da83a5734b087672098f55f6b275391118938cb9d93dce5f3e",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "12512b5a-7ab7-42b3-897e-03d2b084f9cb",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "169963a5e22ffb37b3a108d8c844a6659a9bd55d3f01fc40adc8ce4a146e979d",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "06535529-031d-4bf2-97b0-d37a1598a68b",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "f05ebda99814e7560173bd111d2293f499012b7d26adc72e1d101ab457e3173f",
+      "waktu_suara": "2026-12-12T12:20:59.126Z"
+    },
+    {
+      "id": "1a00ec0a-6dd5-4526-92fc-ea4cb72f8ba1",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "923530aa9c041a022305748b209d46ca5345a934d6f096c5d4dd8d2729450005",
+      "waktu_suara": "2026-12-12T11:20:59.126Z"
+    },
+    {
+      "id": "bced79d0-9667-4971-b685-e77e0cb3365c",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "fe4d62df253d223d8805377b88ae88a4cfec239db96f9db22b8a71dc602105bd",
+      "waktu_suara": "2026-12-12T10:20:59.126Z"
+    },
+    {
+      "id": "92d496a0-e2cf-48e6-8bf7-778563abd278",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "e5904faeb78edd8a7c050efc42c2448da20e1ceb2e38e46b72f4279fb67da831",
+      "waktu_suara": "2026-12-12T09:20:59.126Z"
+    },
+    {
+      "id": "382546d0-e7e5-47d8-8dcd-2cf5d4cdb4e8",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "a8b562814cac0a490f9da6a034186ec1c6cb51a7b0dec23af072e702ea448c8c",
+      "waktu_suara": "2026-12-12T08:20:59.126Z"
+    },
+    {
+      "id": "7c1c4f25-a847-4f8d-9478-c767652eee9b",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "d0662db5c05da2d83f032d41289e16c3d491c3e702bcc24884a280e3bff82da2",
+      "waktu_suara": "2026-12-12T07:20:59.126Z"
+    },
+    {
+      "id": "f07d65f4-1bb3-4305-a747-81b7f91ff935",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "23923ca3d439400edb07ebfc5f0aa4b97c7de6c588bf3f56607ce123408dabb7",
+      "waktu_suara": "2026-12-12T06:20:59.126Z"
+    },
+    {
+      "id": "7a762d87-35a0-4cef-97ab-93e4ac497662",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "acd1914ce94ba5105534fa393918dcaa9e4422011a28a93a16ee719e5bae5618",
+      "waktu_suara": "2026-12-12T05:20:59.126Z"
+    },
+    {
+      "id": "6d35881c-b7f6-4a00-b7d6-251875729161",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "5651f908fc72f5643b0b06f76e2f9f7e3d6935d26ba76c5fd7e14cd1cc81d91c",
+      "waktu_suara": "2026-12-12T04:20:59.126Z"
+    },
+    {
+      "id": "dcf05dd9-8246-42bb-9977-566a9f3daf96",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "ef989bddf6f54443d512991d8522e432e3f58de5c0a18f29a0077181018f3c1b",
+      "waktu_suara": "2026-12-12T03:20:59.126Z"
+    },
+    {
+      "id": "9f117072-666b-441d-a7f5-921d62cb20eb",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "29cdfb57b4ce2a03b81321fa49cf495c23dccabceccdc4ef6265f31dcfce86f7",
+      "waktu_suara": "2026-12-12T02:20:59.126Z"
+    },
+    {
+      "id": "a4ca02b7-99a7-4e28-962f-1addf286d0af",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "cc2b0d04e88078f806d8ff64227c334980bbcf4389d7021b975d29de3c25de8e",
+      "waktu_suara": "2026-12-12T01:20:59.126Z"
+    },
+    {
+      "id": "2a559de0-5fad-4677-a763-43193f6a4743",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "6852c4ba285c28ea8f1c74d11b7e0d79b0eb6600545f968f62e99775b95aca76",
+      "waktu_suara": "2026-12-12T00:20:59.126Z"
+    },
+    {
+      "id": "ccaed761-62e0-4575-9c08-e9c1a24af915",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "f2b0d8266a472a0a2fa613e914cdae71542c1852fef35cc12c122546b0bb9a9a",
+      "waktu_suara": "2026-12-11T23:20:59.126Z"
+    },
+    {
+      "id": "70d0a87e-db2d-40e5-9009-4aeb2142e106",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "23d14224cc3cdde3dfa30f80a2bf1f659a5667537a1c903cee25cf8aaee3dfab",
+      "waktu_suara": "2026-12-11T22:20:59.126Z"
+    },
+    {
+      "id": "36482225-04c0-459e-b2cd-86ada1127b6c",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "a1989cebf7452b146f65fd356c2e2791f4d1718891e053f4757c26527440c78e",
+      "waktu_suara": "2026-12-11T21:20:59.126Z"
+    },
+    {
+      "id": "73e08bdd-aa89-4053-8b81-454a0ef9c006",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "3033f6e023c164ad076b55572f90c3101fe69a12c579ce6847ee81c72dd8cac3",
+      "waktu_suara": "2026-12-11T20:20:59.126Z"
+    },
+    {
+      "id": "56e22468-ecc5-413f-be4e-dfc16c71b232",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "8ddb63a27701b3dfb9b55b47795a07a4f3eced46e1f069c71fd97c7df6173a88",
+      "waktu_suara": "2026-12-11T19:20:59.126Z"
+    },
+    {
+      "id": "f21c04a1-8c6f-4d7d-9e79-4b03eeea8140",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "f69e5151827cfeb4605a2a8a32013572b7e5d67c6c525c53cc472ca2b7e1a275",
+      "waktu_suara": "2026-12-11T18:20:59.126Z"
+    },
+    {
+      "id": "83589c02-4a06-41de-8fa9-79d08b990453",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "a503982f7345f70fd0c10ed04746a5301f3ec385f5d863fdc587a380b0757d84",
+      "waktu_suara": "2026-12-11T17:20:59.126Z"
+    },
+    {
+      "id": "34dc034a-9788-40e2-a229-5a0029eb9bd7",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "c1a9b3302f741a4b6cc05f80f534f4c296ef18d20119bd3704e02667a8f5630d",
+      "waktu_suara": "2026-12-11T16:20:59.126Z"
+    },
+    {
+      "id": "822b1dfd-d258-41c8-b64a-f646405031ec",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "e2232e0f25f7fb59e5020ff4d039db08738bd8ba3c8a2f9c75fe7ed44948dbd1",
+      "waktu_suara": "2026-12-11T15:20:59.126Z"
+    },
+    {
+      "id": "56cab0d3-98b1-4b1b-ad79-1be75591f619",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "4a29a48344f1b53010029bab1d8df14f994058a5195e61c855ddab5a64e892ac",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "c50c7e4d-7004-4803-8ec0-62fe52b0ec5f",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "4ff05a4ea8cd996a45a4392bfb573b63f3cbc26f885ca6dad59ec124ab19f132",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "58ab19c9-0548-4eec-ac48-092dc7ddcd67",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "9ecb09e5828761af1ee4dce0eafb44d285f763cb287d23056f7143c2b0d2e3e5",
+      "waktu_suara": "2026-12-12T12:20:59.126Z"
+    },
+    {
+      "id": "0f622de8-fb1c-4921-9f1c-e4a661b8970e",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "bd18186ed6b1c49a6e0b37c139a1afd85e6d230a53da74a5c9dbb2058e67bd19",
+      "waktu_suara": "2026-12-12T11:20:59.126Z"
+    },
+    {
+      "id": "b0a83dd3-7aa9-40b3-b448-4f4a42bca72b",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "f632f54b4f51dae68485caf1feabe8f7303830c1864ca54b8ccdb4659028ac15",
+      "waktu_suara": "2026-12-12T10:20:59.126Z"
+    },
+    {
+      "id": "8ec5344c-15f4-4600-b2b2-1d85f46cf008",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "8e5fcac2d3028dad43198c2713b4a6407301bcdbad25cc531ab1752a650d1ef7",
+      "waktu_suara": "2026-12-12T09:20:59.126Z"
+    },
+    {
+      "id": "7b15f894-9a4c-4a1c-bebe-9b0b1d4f6b85",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "a2cb6e4389f756fafbeea5054c7b3c93012d09e0172694d0cd25d2a04405087a",
+      "waktu_suara": "2026-12-12T08:20:59.126Z"
+    },
+    {
+      "id": "0d9add9f-7013-4bb4-890a-b36076382f4b",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "68232a023bb5c7585375386058fa844024a0118c3e739806f84fe1a8eb19bccd",
+      "waktu_suara": "2026-12-12T07:20:59.126Z"
+    },
+    {
+      "id": "3f007b99-3a59-4ff4-8b7e-0b3084700912",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "aeac2425293d771d17b3b148b917e4bc8383910aa4bb9b162fd31faf5fd72a9d",
+      "waktu_suara": "2026-12-12T06:20:59.126Z"
+    },
+    {
+      "id": "49fb7c94-f2a9-4e38-91a1-94fd6c8b1329",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "8422ff11b08e69ceffd12c4f19df100f16aece4f5a320eaa58a00a1e84b153e9",
+      "waktu_suara": "2026-12-12T05:20:59.126Z"
+    },
+    {
+      "id": "c98a79b5-7447-46ed-a5df-48eafbd32a24",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "af8904c6cc2a7a340c774677c044dd02846807b42ddff15f641f545edf7f103d",
+      "waktu_suara": "2026-12-12T04:20:59.126Z"
+    },
+    {
+      "id": "810eb068-6bfa-4c0a-a413-fdd893ac4068",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "4583c187510b942899aa76035bd1955099bbb24dbe6173c0515a1b4d3848e2c3",
+      "waktu_suara": "2026-12-12T03:20:59.126Z"
+    },
+    {
+      "id": "44a7576b-8499-4850-a458-99e07b083b02",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "7a820d60880b8d3c197e5cad72754ff2909cecdfaf1045d90c7403919b413093",
+      "waktu_suara": "2026-12-12T02:20:59.126Z"
+    },
+    {
+      "id": "51195fb2-e2fb-4f3c-921a-eab21f003d4a",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "f5c36a3bec6f573ae82fe4ca05ff408e4364fccb8d501e81afd23b372f050e67",
+      "waktu_suara": "2026-12-12T01:20:59.126Z"
+    },
+    {
+      "id": "1598a6c9-1fbe-4589-9187-b0a9042f39a0",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "bf5f77ee2f2e3c2f01f7be1d08e6c8fee9b1289f4907a1c8a620c8eaa3d74341",
+      "waktu_suara": "2026-12-12T00:20:59.126Z"
+    },
+    {
+      "id": "4f1c748b-496b-4e02-a47f-32ab1b705c52",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222202",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "b8e68bd11412d86e430616d05a78d457031f59734bbacfedb37fc3b1711b202a",
+      "waktu_suara": "2026-12-11T23:20:59.126Z"
+    },
+    {
+      "id": "dcd3bdcd-5862-4a09-bd51-af71186f9fae",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "4ded84425e5d3abd44e788c16c177e58c6a19fe159b96969188ecde4f95fc302",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "c86742f9-c802-4aec-90a5-798b65481db4",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "8714c252e2bf2bbc384fc910a6e330e562a36957d0f9efd9d809c6734387c0cf",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "2a378658-4314-4868-9be6-487713d7d837",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "704813b6b4959f7a0e766c3f02233dfb302bb3cb602560d991e06f2db4ddaf4d",
+      "waktu_suara": "2026-12-12T12:20:59.126Z"
+    },
+    {
+      "id": "cae9cf08-d113-4ac2-a892-72a22eb1af9b",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "bc895d02d870cd5fc0ec1e65d29d899ad7905f498aad05b0b44632b2272af81f",
+      "waktu_suara": "2026-12-12T11:20:59.126Z"
+    },
+    {
+      "id": "9a4c5b1f-94d2-451b-9c85-202626934503",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "923b43d9a4a521ae969caf698bffbc08e458a0e72d210e53054b024bbee6bc8e",
+      "waktu_suara": "2026-12-12T10:20:59.126Z"
+    },
+    {
+      "id": "8aad04bf-01ee-4eb7-a438-6a0e7fe0cdd1",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "833066ba3505048e3017f5905e9ab611796b1ddedbd58f5d05fa1f3fe5e6a198",
+      "waktu_suara": "2026-12-12T09:20:59.126Z"
+    },
+    {
+      "id": "d03d8537-1a59-4ff9-9fcc-7c22b7439559",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "893f1a73b4e14a94378fa6076ed2fb7f377e274109ab0b07dc3bf2c0c5879acc",
+      "waktu_suara": "2026-12-12T08:20:59.126Z"
+    },
+    {
+      "id": "87f90e65-a560-4dec-9a83-00873fb61e68",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "3a2deaddfe4c585b16b0abf855afa65a2d5e91b598fbdbb44fa54225cdb9430a",
+      "waktu_suara": "2026-12-12T07:20:59.126Z"
+    },
+    {
+      "id": "ea51c04f-0d56-4989-8a64-015d3dceeca7",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "74e1a3d5ab41bdc4d965fadc1c829bd1e74643545a33f99e6a454a338ea75af0",
+      "waktu_suara": "2026-12-12T06:20:59.126Z"
+    },
+    {
+      "id": "3d2f6cce-7022-4254-b7d9-939e43b9f264",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "c912841f341a1e7a464337b06442e4c354796c722cc45860e132d6ab50103f42",
+      "waktu_suara": "2026-12-12T05:20:59.126Z"
+    },
+    {
+      "id": "a03eb2dc-57cf-4bab-b1dc-22454e0ba6d6",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "3fda9c0829a8923270d8b88b2519f12336edebf5040eee9ea482dceb59926f6e",
+      "waktu_suara": "2026-12-12T04:20:59.126Z"
+    },
+    {
+      "id": "eeb731b2-a18d-4c4e-b367-9457c4908c75",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "d5cbac21bcd85f2b91f19437f7334d1cae39415986c43883e148415d94d8096e",
+      "waktu_suara": "2026-12-12T03:20:59.126Z"
+    },
+    {
+      "id": "b3d7b684-6a75-4d7d-99d0-ff2ed6321ffd",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "c8885f8de59043ed3ada3071694b203e7840e35e85f8fece9a996c637e9f41e9",
+      "waktu_suara": "2026-12-12T02:20:59.126Z"
+    },
+    {
+      "id": "7f65ce53-6161-43f0-9265-a52cff105f2e",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "1ad91cb612f773732462a779d8dff14809da1fe82b1ff3715c50d2e88b767426",
+      "waktu_suara": "2026-12-12T01:20:59.126Z"
+    },
+    {
+      "id": "943e3997-b14c-4fa0-a376-4b242b438766",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "f78254c5b334818c50cf9ba57118d6152700fd933032aa41f03164419a073ed6",
+      "waktu_suara": "2026-12-12T00:20:59.126Z"
+    },
+    {
+      "id": "7aba2339-1955-4af0-83d0-4549e60fa5d8",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "f10477d80235242a711c51bf496984a3aa47283fccfca5abaabe01ff807d8cba",
+      "waktu_suara": "2026-12-11T23:20:59.126Z"
+    },
+    {
+      "id": "66379187-97c9-4343-a22d-44d294ad0ff3",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "1bf36dc53761f61f4d7d51a8021edcd1ae819af80e8200c42a6b34db3f0e0530",
+      "waktu_suara": "2026-12-11T22:20:59.126Z"
+    },
+    {
+      "id": "5b9c6f97-528c-4406-80b9-f807e0856f56",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "255ec5d2f8543b6b2f8855a10e1e573c76e2960cc7285d732cc9a59f0783bd2c",
+      "waktu_suara": "2026-12-11T21:20:59.126Z"
+    },
+    {
+      "id": "24eb5860-4d55-4837-8042-c27c35152db7",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "33029b923b4427e1c24e49a5540883ad67f058133d0ff05568655b9fc61aeb41",
+      "waktu_suara": "2026-12-11T20:20:59.126Z"
+    },
+    {
+      "id": "341f6251-7175-4dff-8f3c-d01d2f10fad8",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "2146acbf564d6b6b1c82a1b20b05740e8a3665818dfbafa1efb4139732c6d38a",
+      "waktu_suara": "2026-12-11T19:20:59.126Z"
+    },
+    {
+      "id": "4005ad15-9b22-4fe5-8548-e69ce185b6a1",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "483b239f200fab128f12e86e840a2e90f5b281280e13a4d2cbe63d72460ad7b4",
+      "waktu_suara": "2026-12-11T18:20:59.126Z"
+    },
+    {
+      "id": "b2b9a946-c664-4fb7-9527-4ddf0f612eab",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "7122c3a1980cc1d002f90d4849e20c68280f357c336fa8a50cb28ab55251093d",
+      "waktu_suara": "2026-12-11T17:20:59.126Z"
+    },
+    {
+      "id": "b28d1531-45a8-449c-9c54-bea3de4a66ba",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "2f2b74e1fa30d0f49a74143e05443510edbc2c666ce811adc5d6c5f7a9a34eb4",
+      "waktu_suara": "2026-12-11T16:20:59.126Z"
+    },
+    {
+      "id": "6f80ed25-3909-4900-8f72-20f3ef3f12cc",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "cf1314a1cb6583dd78d0dbad043fd16069a6781b7541a3e7d7154dc995ef2d38",
+      "waktu_suara": "2026-12-11T15:20:59.126Z"
+    },
+    {
+      "id": "322ed51e-ff75-4742-a71b-efd8491848a4",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "7993a6ed632709113148461fb8603fdc574f2a03a40d52a5e1894dbabdfec856",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "53b767ae-14b8-4dac-b2c9-a3b661933f15",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "95e53debb10290f6f312857f4ad3907fa634c019b7d2f092e7181d9e7781c348",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "9b71c52b-b8a3-47cb-966d-6426863a161e",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "b53545747805df0b763651453cd32ce1db97b95825fd0b5c497f4d020ffa5e00",
+      "waktu_suara": "2026-12-12T12:20:59.126Z"
+    },
+    {
+      "id": "5549eb99-bff4-420d-aeef-306927af58f7",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "c94cc767c7decea4b7ddf9337f9baea74bd4a615691ca245f9e488c26a56acb2",
+      "waktu_suara": "2026-12-12T11:20:59.126Z"
+    },
+    {
+      "id": "7c3ad848-b51f-4a46-bab4-175e8b2596e2",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "478e56dd60432e24f4208e2ff452b27329050d9739164b77f453f640d3137628",
+      "waktu_suara": "2026-12-12T10:20:59.126Z"
+    },
+    {
+      "id": "652997be-5e9a-46ef-bb81-a74f7d5e39ee",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "35e6898874d7df9ade49c88de44cc159d12d9a73ee56c2de4d1ab99e5a43938e",
+      "waktu_suara": "2026-12-12T09:20:59.126Z"
+    },
+    {
+      "id": "2135daf4-5452-4cf7-a40c-71617089c555",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "142dc15cabaf2cb68ca332784ce45c2755a1a21c8d87078723e65356118f4b9f",
+      "waktu_suara": "2026-12-12T08:20:59.126Z"
+    },
+    {
+      "id": "33966a49-1fec-4bb6-9b21-84960b9f4813",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "ac62f03ad12a4ab6e1c7c64269ba526f768dce9bd6ce701457308520de137cb2",
+      "waktu_suara": "2026-12-12T07:20:59.126Z"
+    },
+    {
+      "id": "96942eb9-9ce6-499d-ac0f-7edc1aca0c28",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "3fbbc7cea225cf74566808f6dae34980fb1216ca9a75fcbea4cf6324a98cb76b",
+      "waktu_suara": "2026-12-12T06:20:59.126Z"
+    },
+    {
+      "id": "add7955f-984c-4967-b5e5-6ca8bc5da42a",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "57fd908cdaab7882c82cf73fa7b3b19b025573990bcbc5657943782541c6a613",
+      "waktu_suara": "2026-12-12T05:20:59.126Z"
+    },
+    {
+      "id": "0e95cfb4-4e64-4123-aad3-456e06ce5879",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "79def4bcee6631306511f988fc9c6267ff7eb4e32757a4bad5e06dda33830993",
+      "waktu_suara": "2026-12-12T04:20:59.126Z"
+    },
+    {
+      "id": "afcc93fe-0cac-49b3-9543-a6ff2d021b3b",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "cf93605e594e4d61c66a3699615af7c76e4bde787b2a3ad64c671d3e59ea25ca",
+      "waktu_suara": "2026-12-12T03:20:59.126Z"
+    },
+    {
+      "id": "cb9692fe-4aeb-4bba-b0d5-a4c6ba9c9f98",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "59218d55632566c79d5c1496751d02f753695b6c60aa2271b41eb7081614e468",
+      "waktu_suara": "2026-12-12T02:20:59.126Z"
+    },
+    {
+      "id": "b7fb30b0-41af-4fd7-9164-b24829b8fddb",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "bf5c0bf49d6256d8df376a078c33cd8163a171b35ed37f44d8e6173459902678",
+      "waktu_suara": "2026-12-12T01:20:59.126Z"
+    },
+    {
+      "id": "3f7ee9b2-323a-4718-9694-dd55a705093e",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "e21cacf39269a2170c59bb818b4ff1585c09e50bd111b1da15ad7a28535d128f",
+      "waktu_suara": "2026-12-12T00:20:59.126Z"
+    },
+    {
+      "id": "c46089e0-298a-4231-8ab2-160bfec7ab53",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "a0797f629fdac499c2bf86cae9c6aea4f2ca21d6d526e8cf9a7ec84b0fa2579b",
+      "waktu_suara": "2026-12-11T23:20:59.126Z"
+    },
+    {
+      "id": "b9b8c3fb-672b-47ac-86e4-52ab0c9f5c61",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "310d0f8cd7ab92e29373a4c5075adc0fe3762cf461db8e854dbda8f6a4cfbc3b",
+      "waktu_suara": "2026-12-11T22:20:59.126Z"
+    },
+    {
+      "id": "dc04a7cb-e586-4372-837e-6472aabbe709",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "56eae1771dd0a69e73f4d869795089db554857257ada4f9fed8c4156863856f0",
+      "waktu_suara": "2026-12-11T21:20:59.126Z"
+    },
+    {
+      "id": "42c9dc44-9945-458f-a3f1-66cea89fa4f1",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "10f1feecc2b85bb6e774f220c83fe4793931c55b1c6c83b840432ca4d4651401",
+      "waktu_suara": "2026-12-11T20:20:59.126Z"
+    },
+    {
+      "id": "968db96f-b2a7-4330-9640-202471a209a1",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "ae252d6e1345bf4d4324f02e05b0618cbce8d68df60262a6d927fce711af2cb0",
+      "waktu_suara": "2026-12-11T19:20:59.126Z"
+    },
+    {
+      "id": "ad8ba4f4-8814-4ce7-bc5d-eff8af55cfef",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "0e1f8cf3d9e631c3f9805fb0103db451b4e79b6fb6ce801f01a326782f7f5183",
+      "waktu_suara": "2026-12-11T18:20:59.126Z"
+    },
+    {
+      "id": "f12bcefc-58d0-4c8b-b85b-c57a0ad7c3cb",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "0a86d709f33c1360f372ca51612ab1155857fa25fd18dce605fbe3354195571d",
+      "waktu_suara": "2026-12-11T17:20:59.126Z"
+    },
+    {
+      "id": "f19a9bf2-a955-41f6-85f7-8d405c54cc6b",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "bbfe2d3db1de1a5848ba48c2124506761ece2b167d0905def888cddb92384971",
+      "waktu_suara": "2026-12-11T16:20:59.126Z"
+    },
+    {
+      "id": "c783ff74-1bba-4a68-882d-f5b1a790e04f",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "bfcbb2f9ea100a251ffef8492fb94d39596ee647f3c90aea645c992b1c2e14fc",
+      "waktu_suara": "2026-12-11T15:20:59.126Z"
+    },
+    {
+      "id": "40d1a963-b2b4-4be0-a415-7829ab162a5e",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "45035fcd13ab5c498eff6ac9439bcfc48ec15852aa06938d16f1e11ac1bc45ab",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "2926a955-8c87-4128-a64f-3e34f9ed3677",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "3d0db716c6f0b735cb81ca0f24cede119d4f4995ce8a01dbe4aab554c06a086b",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "ecabd8b8-eab6-4037-b988-bd9cb73657ff",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222201",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "ce6fda9911cba6aef10f7f1af53b232ddab6f1e73c503517f6128708e083112a",
+      "waktu_suara": "2026-12-12T12:20:59.126Z"
+    },
+    {
+      "id": "a85199a1-051c-4dfa-9636-35d1c7698ac8",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "fc21d509597f1fc205e1605444108099f7c8734dce7f2a99c3328f923a293f35",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "5c339476-deee-424c-9467-55696be126f9",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "ba8ed5a7e941877bc308b6796cb3ee87f93310658895ad6a4d74eecf2fd985de",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "d4b4d28c-0fb9-4cb2-b82e-7c2f1fb43f7e",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "4c32bb0c770a7cee2ad8f64de97f1d9064c350cedd123ea66efbd2280cf6c693",
+      "waktu_suara": "2026-12-12T12:20:59.126Z"
+    },
+    {
+      "id": "bfb8ff77-49b5-433f-a913-c213c0e71378",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "71e27a5c681f20ecdcfd4128c89d970feecf75bc5e4b55ca74cf546a96d05fa9",
+      "waktu_suara": "2026-12-12T11:20:59.126Z"
+    },
+    {
+      "id": "cda2235a-1bdf-4697-af78-3bf11f161248",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "2f65d89b036c87899bba7499631068563ffdc277b812e7f4f73bf5492a77dc38",
+      "waktu_suara": "2026-12-12T10:20:59.126Z"
+    },
+    {
+      "id": "c4f78407-9c92-4c6d-a316-2de938fb18a2",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "e447955096fec327a7bf265890c9bad78bcb2577fdb6c57f485a15c9d072e00e",
+      "waktu_suara": "2026-12-12T09:20:59.126Z"
+    },
+    {
+      "id": "297f8464-b075-4d33-90e6-09cc1f61a5db",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "7fc758629ffe0e0cfc06ac10f9d84444938aaecbd004fec63f914e72ec415b3e",
+      "waktu_suara": "2026-12-12T08:20:59.126Z"
+    },
+    {
+      "id": "9f90e51e-4dd3-4076-9983-9ed0b86cc405",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "012784745241b6ec498312067558736a817314547a139696142ee981e14cf343",
+      "waktu_suara": "2026-12-12T07:20:59.126Z"
+    },
+    {
+      "id": "de831f0e-c079-40f4-ba57-d6fc9453341d",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "1b3a6cea5f8033e903747b012a8bee2496b0bc8f5d38dee274e11c4b72cc51ef",
+      "waktu_suara": "2026-12-12T06:20:59.126Z"
+    },
+    {
+      "id": "45f67fbe-8a28-43f7-bc6b-e093df2dd7c6",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "251d99ba30861778b9c758d1917ea2c49f8b729a5e0d6a9a419549c0a94f84f6",
+      "waktu_suara": "2026-12-12T05:20:59.126Z"
+    },
+    {
+      "id": "4dc4fd54-fbe5-4661-833d-e7bd4b7259d6",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "619b86be13d5aebec0a8df4469c97893547ca580c44eb1f9ddaf84659464b1ca",
+      "waktu_suara": "2026-12-12T04:20:59.126Z"
+    },
+    {
+      "id": "53f88f19-8f25-49a1-a935-6a99608bc87b",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "53b10ea4e5afc2d9ee800fcd59c5f5dc22e1692a4d4e72482e7141c6904c22b9",
+      "waktu_suara": "2026-12-12T03:20:59.126Z"
+    },
+    {
+      "id": "0311271e-8a7f-499f-ae27-14e951b5172a",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "6f33ce9510fde57507328139d92e985f975b9c02b3c48a281ca4af5b71a02a2a",
+      "waktu_suara": "2026-12-12T02:20:59.126Z"
+    },
+    {
+      "id": "dc7cd2cc-3452-4c41-838e-bed42a58ce33",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "1ec00fbd5672c7af5060576326be6a3f99ea5436b54efa9d128bb379a08de16e",
+      "waktu_suara": "2026-12-12T01:20:59.126Z"
+    },
+    {
+      "id": "731bcb93-e26c-474b-9769-104ce7f8e224",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "bd9c06c1320873c5b3df245998608ddc255c32b526b7e792bca98ef004bd2f20",
+      "waktu_suara": "2026-12-12T00:20:59.126Z"
+    },
+    {
+      "id": "462baf5a-0e51-454b-aee9-96ea30cf665d",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "270f4212514e4b97b9a0a291c0d2e3621f2c721873b0f10d1cae8d9227e1d1a7",
+      "waktu_suara": "2026-12-11T23:20:59.126Z"
+    },
+    {
+      "id": "f25ed578-10b6-4457-9ba4-15b0c1db5015",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "0421564e1dde675d6c1fb45d3facf21386ce2bb165e89af06039f05759d9fa75",
+      "waktu_suara": "2026-12-11T22:20:59.126Z"
+    },
+    {
+      "id": "ded1ebb2-1ba0-4978-84f9-b252d735b7fd",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "dc09ac4622a6bf7dd91923071838dacfca960eab36c4cd5691e6b707023b7803",
+      "waktu_suara": "2026-12-11T21:20:59.126Z"
+    },
+    {
+      "id": "9876c61d-0c66-4953-a092-e724faa8795b",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "c555889c8e3be1799bff4efce6c8a087fd1f542855a5788030619cd2edd673d9",
+      "waktu_suara": "2026-12-11T20:20:59.126Z"
+    },
+    {
+      "id": "3562598f-f4e6-4bb0-b478-7d94809ea4eb",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "3f447e83db08b6e740c3eb2cd5e954886c7fda7a30c2fd8d3867fd9eb3e4d4de",
+      "waktu_suara": "2026-12-11T19:20:59.126Z"
+    },
+    {
+      "id": "a3c0bded-e770-4f38-ae03-2b9d4f4db7b7",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "fbe8d208f608e1fb9bf5aa1da6fba116c7c6644465f132a614a76ec2f8331d09",
+      "waktu_suara": "2026-12-11T18:20:59.126Z"
+    },
+    {
+      "id": "6a401286-5b63-4129-b71e-ecfc9ff5d58f",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "c0f75b75f6298d8f1f6cfdbbb887eb1449a1e6c710142b7c3465b2f0bce32454",
+      "waktu_suara": "2026-12-11T17:20:59.126Z"
+    },
+    {
+      "id": "c341dec0-0fb4-4240-ac11-af8f56a401d5",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "cfeab3f9522f41ebe86aff2b6f78343b9cb6a93b5fb9fc04c7decc669dd6d40c",
+      "waktu_suara": "2026-12-11T16:20:59.126Z"
+    },
+    {
+      "id": "ad60f7c0-2c9c-4a7b-a85b-68fd9bac8c28",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "61040bdaabe32b3485c1d085dd0fc2322be224db97798eb616ec0dc9bc6b3c8e",
+      "waktu_suara": "2026-12-11T15:20:59.126Z"
+    },
+    {
+      "id": "1ba4eb7c-f4dd-417c-bf76-45ca85e8b1c0",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "1a9aac42844aa22c0f7d1af17c6668c8e4fad1ed2496504410a0a1bc43ddca84",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "2f43dead-7fcf-41fd-9c5c-28a4be96a59c",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "c37a39cd6e0368d088da80f1c1ab6ce92d2f6bbed7096b99837aad23b0d05845",
+      "waktu_suara": "2026-12-12T13:20:59.126Z"
+    },
+    {
+      "id": "f4171ea5-2482-4286-ad64-b1282a0a6fbb",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "cf2cb22b0c54fedfc8756d71f99a6d61b78d1ccc9135441f2e51b3a90f19fc21",
+      "waktu_suara": "2026-12-12T12:20:59.126Z"
+    },
+    {
+      "id": "4563d400-4277-4058-9546-8e3180424859",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "1eb7ad81edcbc803900ff53d35ceea1f03f63a183005aa8b246d44fd8ae5d847",
+      "waktu_suara": "2026-12-12T11:20:59.126Z"
+    },
+    {
+      "id": "80f0948c-b0a6-4053-bd14-e590e2603e37",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "b07d5fc4173aacc20d191c8d94321cae0be3a15e4bd6d5540eae5bbf47a914fa",
+      "waktu_suara": "2026-12-12T10:20:59.126Z"
+    },
+    {
+      "id": "046ee494-9533-4b1a-a3c3-72f1098a03aa",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "da509d922ccf50993ae1f0b4901d0621fc05de9fffdcd0b079f810847f9fae4d",
+      "waktu_suara": "2026-12-12T09:20:59.126Z"
+    },
+    {
+      "id": "b329b6fd-f72e-4180-ad80-7c42bf0264c9",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "26a611a7aae75b05aa6fab99b82f0c194af1c7cc4d7ab55f9cf62323e766faf4",
+      "waktu_suara": "2026-12-12T08:20:59.126Z"
+    },
+    {
+      "id": "bb558b27-4290-4a02-a2f9-51b684036e46",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "9e3eaecfda69435f0d4c772d45ed49cb567c7d23e5360a4ab5e813a4b7979597",
+      "waktu_suara": "2026-12-12T07:20:59.126Z"
+    },
+    {
+      "id": "46ae4f68-bbd4-44e8-aaf1-e1f8be98bc76",
+      "periode_id": "33333333-3333-4333-8333-333333333302",
+      "menu_id": "22222222-2222-4222-8222-222222222203",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "f0a293882ce3f4fac1e24efc23b155602c8fa004904fbed04100ddfc5889ae18",
+      "waktu_suara": "2026-12-12T06:20:59.126Z"
+    },
+    {
+      "id": "a3e45c68-d234-4599-a236-d2c00a93a335",
+      "periode_id": "5c8af2d5-d176-4b42-b2e4-b742197e512c",
+      "menu_id": "22222222-2222-4222-8222-222222222205",
+      "sppg_id": "11111111-1111-4111-8111-111111111102",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "8b66da167a47f305f85965a4acb9675e71428c7968f622391f079dc1044a8fd1",
+      "ip_hash": "d96895e02ac03f460e70b9cfef67394d45e106728b638636b1d993c218d8da8c",
+      "waktu_suara": "2026-12-13T16:50:51.453Z"
+    },
+    {
+      "id": "d1e29068-6355-4892-9103-519e7b619736",
+      "periode_id": "5c8af2d5-d176-4b42-b2e4-b742197e512c",
+      "menu_id": "22222222-2222-4222-8222-222222222204",
+      "sppg_id": "11111111-1111-4111-8111-111111111102",
+      "kode_akses_id": null,
+      "voter_fingerprint_hash": "0c4ee34c557335306230fe82ead1a7bdeed3b2938a9871aa1d0e30ebd192a141",
+      "ip_hash": "d96895e02ac03f460e70b9cfef67394d45e106728b638636b1d993c218d8da8c",
+      "waktu_suara": "2026-12-13T16:55:21.522Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "4e435e26-3e43-486d-add0-d0f9fb69aee7",
+      "sppg_id": "11111111-1111-4111-8111-111111111102",
+      "pengguna_id": null,
+      "aksi": "SUBMIT_VOTE",
+      "entitas": "suara",
+      "entitas_id": "d1e29068-6355-4892-9103-519e7b619736",
+      "detail": {
+        "periode_id": "5c8af2d5-d176-4b42-b2e4-b742197e512c",
+        "menu_id": "22222222-2222-4222-8222-222222222204"
+      },
+      "ip_hash": "d96895e02ac03f460e70b9cfef67394d45e106728b638636b1d993c218d8da8c",
+      "created_at": "2026-12-13T16:55:21.525Z"
+    },
+    {
+      "id": "347da727-a4f5-4f4d-b628-5e667d76b675",
+      "sppg_id": "11111111-1111-4111-8111-111111111102",
+      "pengguna_id": null,
+      "aksi": "SUBMIT_VOTE",
+      "entitas": "suara",
+      "entitas_id": "a3e45c68-d234-4599-a236-d2c00a93a335",
+      "detail": {
+        "periode_id": "5c8af2d5-d176-4b42-b2e4-b742197e512c",
+        "menu_id": "22222222-2222-4222-8222-222222222205"
+      },
+      "ip_hash": "d96895e02ac03f460e70b9cfef67394d45e106728b638636b1d993c218d8da8c",
+      "created_at": "2026-12-13T16:50:51.453Z"
+    },
+    {
+      "id": "cada9fdf-65ed-4d85-8c8c-493c2a1d3aac",
+      "sppg_id": "11111111-1111-4111-8111-111111111102",
+      "pengguna_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa01",
+      "aksi": "UBAH_STATUS_PERIODE",
+      "entitas": "periode_voting",
+      "entitas_id": "5c8af2d5-d176-4b42-b2e4-b742197e512c",
+      "detail": {
+        "dari": "draf",
+        "ke": "aktif"
+      },
+      "ip_hash": null,
+      "created_at": "2026-12-13T16:49:46.150Z"
+    },
+    {
+      "id": "8270532a-4a49-4438-87b8-618eb6e45b90",
+      "sppg_id": "11111111-1111-4111-8111-111111111102",
+      "pengguna_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa01",
+      "aksi": "BUAT_PERIODE_VOTING",
+      "entitas": "periode_voting",
+      "entitas_id": "5c8af2d5-d176-4b42-b2e4-b742197e512c",
+      "detail": {
+        "judul": "Tes Voting SPPG Menteng",
+        "slug_publik": "tes-voting-menteng"
+      },
+      "ip_hash": null,
+      "created_at": "2026-12-13T16:37:18.726Z"
+    },
+    {
+      "id": "8136252b-eff9-4518-ba47-c29e3fe38cc0",
+      "sppg_id": null,
+      "pengguna_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa01",
+      "aksi": "LOGIN",
+      "entitas": "profil_pengguna",
+      "entitas_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa01",
+      "detail": {
+        "role": "platform_admin"
+      },
+      "ip_hash": "d96895e02ac03f460e70b9cfef67394d45e106728b638636b1d993c218d8da8c",
+      "created_at": "2026-12-13T16:35:20.307Z"
+    },
+    {
+      "id": "8532bc99-f3cb-42dd-9d53-c2c76980c6a5",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "pengguna_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa02",
+      "aksi": "LOGIN",
+      "entitas": "profil_pengguna",
+      "entitas_id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaa02",
+      "detail": {
+        "role": "admin_sppg"
+      },
+      "ip_hash": "d96895e02ac03f460e70b9cfef67394d45e106728b638636b1d993c218d8da8c",
+      "created_at": "2026-12-13T16:23:13.484Z"
+    },
+    {
+      "id": "0bcfb9d4-6e62-463e-920e-65a632439244",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "pengguna_id": null,
+      "aksi": "AKTIFKAN_PERIODE",
+      "entitas": "periode_voting",
+      "entitas_id": "33333333-3333-4333-8333-333333333301",
+      "detail": {
+        "judul": "Pemilihan Menu Makan Bergizi Pekan Depan"
+      },
+      "created_at": "2026-12-10T14:20:59.126Z"
+    },
+    {
+      "id": "8fd71372-9d7b-40b1-a86b-6ba0e9c9a96b",
+      "sppg_id": "11111111-1111-4111-8111-111111111101",
+      "pengguna_id": null,
+      "aksi": "TAMBAH_MENU",
+      "entitas": "menu",
+      "entitas_id": "22222222-2222-4222-8222-222222222201",
+      "detail": {
+        "nama": "Nasi Ayam Teriyaki & Tumis Brokoli"
+      },
+      "created_at": "2026-12-09T14:20:59.126Z"
+    }
+  ]
+}

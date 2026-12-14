@@ -1,0 +1,242 @@
+TUTORIAL SETUP VOTE MBG
+
+Tujuan
+======
+Panduan ini menjelaskan cara mengisi konfigurasi Supabase, membuat akun login, menjalankan project, dan mengisi data secara realtime melalui dashboard Vote MBG.
+
+1. Persiapan
+============
+Install:
+- Node.js 22 atau lebih baru
+- Git, opsional
+- Akun Supabase
+- Akun Vercel, jika ingin deploy
+
+Buka terminal pada folder project.
+
+Install dependency:
+
+npm install
+
+2. Buat project Supabase
+========================
+1. Buka https://supabase.com/dashboard.
+2. Buat project baru.
+3. Buka Project Settings > API.
+4. Salin:
+   - Project URL
+   - anon public key
+   - service_role key
+5. Jangan pernah memasukkan service_role key ke kode frontend atau variable yang diawali NEXT_PUBLIC_.
+
+3. Jalankan database
+====================
+Pada Supabase buka SQL Editor.
+Jalankan file berikut sesuai urutan:
+
+supabase/migrations/0001_schema_vote_mbg.sql
+supabase/migrations/0002_rls_and_rpc.sql
+
+Opsional:
+- supabase/seed_demo.sql hanya untuk data demo.
+- Jangan jalankan seed demo jika hanya ingin data produksi.
+
+4. Isi file environment
+=======================
+Salin .env.example menjadi .env.local.
+
+Windows PowerShell:
+
+Copy-Item .env.example .env.local
+
+Isi .env.local seperti ini:
+
+NEXT_PUBLIC_SUPABASE_URL=https://PROJECT_REF.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=ISI_ANON_PUBLIC_KEY
+SUPABASE_SERVICE_ROLE_KEY=ISI_SERVICE_ROLE_KEY
+VOTE_SECURITY_SALT=BUAT_STRING_ACAK_MINIMAL_32_KARAKTER
+NEXT_PUBLIC_APP_URL=http://localhost:3000
+
+Contoh salt:
+
+VOTE_SECURITY_SALT=GantiDenganStringAcakPanjangMinimal32Karakter
+
+Jangan gunakan contoh tersebut di production. Buat salt sendiri.
+
+5. Buat email login
+===================
+1. Buka Supabase Dashboard.
+2. Pilih Authentication > Users.
+3. Klik Add user > Create new user.
+4. Isi email dan password.
+5. Jika tersedia, matikan Confirm email untuk testing lokal. Untuk production, lebih aman biarkan konfirmasi email aktif.
+6. Catat User UID. Jangan kirim password ke siapa pun.
+
+Email Auth saja belum cukup. User harus memiliki data pada tabel profil_pengguna.
+
+6. Hubungkan user ke profil_pengguna
+====================================
+Buka SQL Editor. Ganti nilai berikut:
+- USER_UUID dengan UID user dari Authentication > Users.
+- SPPG_UUID dengan id SPPG yang sudah ada.
+- EMAIL_USER dengan email login.
+
+Jalankan:
+
+insert into public.profil_pengguna (
+  id,
+  sppg_id,
+  nama_lengkap,
+  email,
+  role,
+  status_aktif
+) values (
+  'USER_UUID',
+  'SPPG_UUID',
+  'Nama Admin',
+  'EMAIL_USER',
+  'admin_sppg',
+  true
+);
+
+Role yang tersedia tergantung schema project. Gunakan role yang diterima constraint database, biasanya:
+- admin_sppg
+- platform_admin
+- operator_sppg, jika tersedia pada schema
+
+Jika profil sudah ada, gunakan update:
+
+update public.profil_pengguna
+set status_aktif = true,
+    sppg_id = 'SPPG_UUID',
+    role = 'admin_sppg'
+where id = 'USER_UUID';
+
+7. Isi data SPPG
+================
+Data SPPG harus dibuat sebelum menu dan periode voting.
+
+Urutan pengisian:
+1. Buat atau pastikan data SPPG tersedia.
+2. Login memakai email yang dibuat di Supabase Auth.
+3. Buka Pengaturan dan lengkapi profil SPPG.
+4. Buka Menu.
+5. Tambahkan menu, deskripsi, kategori, foto, gizi, dan bahan.
+6. Buka Periode Voting.
+7. Buat periode baru.
+8. Pilih minimal 2 menu.
+9. Isi waktu mulai dan waktu selesai.
+10. Simpan periode.
+11. Klik Buka Voting.
+12. Klik Salin Tautan.
+
+Semua data produksi dibaca dan disimpan ke Supabase. Tidak perlu mengubah source code untuk mengisi menu, periode, atau suara.
+
+8. Cara memakai link voting publik
+==================================
+Format link:
+
+https://DOMAIN_APLIKASI/vote/SLUG_PERIODE
+
+Contoh:
+
+http://localhost:3000/vote/menu-pekan-2-coblong
+
+Link dapat dibuka pada browser atau perangkat lain. Halaman publik tidak memerlukan login admin.
+
+Untuk membagikan:
+1. Buka Periode Voting.
+2. Pastikan status periode Aktif.
+3. Klik Salin Tautan atau Bagikan WhatsApp.
+4. Kirim link kepada penerima.
+
+Server tetap memeriksa status periode, menu, token, dan duplikasi suara. Jangan hanya mengandalkan validasi frontend.
+
+9. Menjalankan project lokal
+============================
+Jalankan pemeriksaan:
+
+npm run typecheck
+npm run lint
+npm test
+npm run build
+
+Jalankan aplikasi:
+
+npm run dev
+
+Buka:
+
+http://localhost:3000
+
+Jika muncul error AuthRetryableFetchError atau fetch failed:
+- Periksa NEXT_PUBLIC_SUPABASE_URL.
+- Periksa NEXT_PUBLIC_SUPABASE_ANON_KEY.
+- Pastikan URL tidak memiliki spasi atau tanda kutip.
+- Pastikan internet aktif.
+- Restart server setelah mengubah .env.local.
+- Pastikan Supabase project tidak sedang paused.
+- Pastikan browser tidak memblokir cookie.
+
+10. Deploy ke Vercel
+====================
+1. Import project ke Vercel.
+2. Buka Project Settings > Environment Variables.
+3. Tambahkan variable berikut untuk Production, Preview, dan Development jika diperlukan:
+   NEXT_PUBLIC_SUPABASE_URL
+   NEXT_PUBLIC_SUPABASE_ANON_KEY
+   SUPABASE_SERVICE_ROLE_KEY
+   VOTE_SECURITY_SALT
+   NEXT_PUBLIC_APP_URL
+4. Isi NEXT_PUBLIC_APP_URL dengan URL Vercel tanpa slash di akhir.
+5. Deploy ulang setelah menambah atau mengubah variable.
+6. Di Supabase buka Authentication > URL Configuration.
+7. Tambahkan Site URL dan Redirect URL sesuai domain Vercel.
+
+Contoh:
+
+https://vote-mbg.vercel.app
+https://vote-mbg.vercel.app/**
+
+11. Keamanan
+============
+- Jangan commit .env.local.
+- Jangan menaruh SUPABASE_SERVICE_ROLE_KEY di client component.
+- Jangan memberi service role key kepada pengguna.
+- Gunakan password unik.
+- Gunakan VOTE_SECURITY_SALT berbeda untuk setiap environment penting.
+- Jangan menghapus RLS.
+- Jangan mengubah RPC voting tanpa memahami validasi duplikasi dan status periode.
+- Jika service role key bocor, segera rotate key di Supabase.
+
+12. Backup dan troubleshooting
+==============================
+Sebelum mengubah schema:
+1. Export database atau buat backup Supabase.
+2. Simpan migration baru, jangan mengedit migration lama yang sudah dijalankan.
+3. Test pada project Supabase staging terlebih dahulu.
+
+Jika login gagal:
+- Pastikan user ada di Authentication > Users.
+- Pastikan email dan password benar.
+- Pastikan profil_pengguna.id sama dengan auth.users.id.
+- Pastikan status_aktif = true.
+- Pastikan sppg_id tidak kosong untuk admin SPPG.
+- Baca error server, bukan hanya pesan browser.
+
+Jika link voting tidak valid:
+- Pastikan slug sama dengan slug_publik di database.
+- Pastikan slug hanya berisi huruf kecil, angka, dan tanda hubung.
+- Pastikan periode ada.
+- Pastikan database migration RPC sudah dijalankan.
+
+Jika suara ditolak:
+- Cek status periode.
+- Cek waktu mulai dan selesai.
+- Cek menu masih terhubung ke periode.
+- Cek mode token dan token yang digunakan.
+- Jika muncul DUPLICATE_VOTE, browser atau identitas pemilih sudah memakai suara pada periode tersebut.
+
+Catatan akhir
+=============
+File source code sudah memakai Supabase sebagai sumber data produksi. Pengisian data realtime dilakukan melalui halaman aplikasi setelah environment dan database siap. Jangan memakai data dummy untuk production.
