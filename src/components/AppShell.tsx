@@ -132,10 +132,10 @@ export function AppShell({
               type="button"
               onClick={handleExitPresentation}
               disabled={loggingOut}
-              className="btn-interactive flex items-center gap-2.5 w-full px-3.5 py-2.5 rounded-xl text-sm font-medium text-blue-700 hover:bg-blue-50 hover:text-blue-700"
+              aria-label="Keluar"
+              className="btn-interactive flex items-center justify-center gap-2.5 w-full px-3.5 py-2.5 rounded-xl text-sm font-medium text-blue-700 hover:bg-blue-50 hover:text-blue-700"
             >
               <LogOut className="w-4 h-4" aria-hidden="true" />
-              <span>{loggingOut ? "Keluar..." : "Keluar"}</span>
             </button>
           ) : (
             <button
@@ -245,10 +245,10 @@ export function AppShell({
                     <button
                       type="button"
                       onClick={handleExitPresentation}
-                      className="flex items-center gap-2.5 w-full px-3.5 py-3 rounded-xl text-sm font-medium text-blue-700 bg-blue-50 min-h-[44px]"
+                      aria-label="Keluar"
+                      className="flex items-center justify-center gap-2.5 w-full px-3.5 py-3 rounded-xl text-sm font-medium text-blue-700 bg-blue-50 min-h-[44px]"
                     >
-                      <LogOut className="w-4 h-4" />
-                      <span>{loggingOut ? "Keluar..." : "Keluar"}</span>
+                      <LogOut className="w-4 h-4" aria-hidden="true" />
                     </button>
                   ) : (
                     <button

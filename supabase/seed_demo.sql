@@ -11,8 +11,8 @@ VALUES
   (
     '11111111-1111-4111-8111-111111111101',
     'demo-coblong',
-    'SPPG Kecamatan Coblong (Demo)',
-    'Jl. Ir. H. Juanda, Coblong',
+    'SPPG Kecamatan Baleendah (Demo)',
+    'Jl. Ir. H. Juanda, Baleendah',
     'Bandung',
     'coblong.demo@votembg.example',
     true,
@@ -30,7 +30,7 @@ VALUES
   )
 ON CONFLICT (id) DO NOTHING;
 
--- Menu Demo untuk SPPG Coblong
+-- Menu Demo untuk SPPG Baleendah
 INSERT INTO public.menu (id, sppg_id, nama, deskripsi, kategori, foto_url, status_aktif, is_demo)
 VALUES
   (
@@ -87,7 +87,7 @@ VALUES
     '33333333-3333-4333-8333-333333333301',
     '11111111-1111-4111-8111-111111111101',
     'Pemilihan Menu Makan Bergizi Pekan Pertama',
-    'Pilih satu paket menu favorit untuk disajikan pada pekan depan di wilayah layanan SPPG Coblong.',
+    'Pilih satu paket menu favorit untuk disajikan pada pekan depan di wilayah layanan SPPG Baleendah.',
     'demo-coblong-pekan-1',
     now() - interval '2 days',
     now() + interval '7 days',

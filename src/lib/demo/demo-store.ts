@@ -41,8 +41,8 @@ function createInitialDemoState(): DemoStoreState {
     {
       id: DEMO_SPPG_1,
       kode_sppg: "demo-coblong",
-      nama: "SPPG Kecamatan Coblong (Demo)",
-      alamat_kecamatan: "Jl. Ir. H. Juanda, Coblong",
+      nama: "SPPG Kecamatan Baleendah (Demo)",
+      alamat_kecamatan: "Jl. Ir. H. Juanda, Baleendah",
       kota: "Bandung",
       logo_url: "/images/demo/sppg-coblong.svg",
       kontak_email: "coblong.demo@votembg.example",
@@ -209,7 +209,7 @@ function createInitialDemoState(): DemoStoreState {
       sppg_id: DEMO_SPPG_1,
       judul: "Pemilihan Menu Makan Bergizi Pekan Depan",
       deskripsi:
-        "Pilih satu paket menu favorit yang akan diprioritaskan pada jadwal penyajian pekan depan di wilayah SPPG Kecamatan Coblong.",
+        "Pilih satu paket menu favorit yang akan diprioritaskan pada jadwal penyajian pekan depan di wilayah SPPG Kecamatan Baleendah.",
       slug_publik: "demo-coblong-pekan-1",
       waktu_mulai: iso(-48),
       waktu_selesai: iso(168),

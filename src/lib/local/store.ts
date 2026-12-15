@@ -339,8 +339,8 @@ function createSeedDb(): LocalDb {
     {
       id: SPPG_1,
       kode_sppg: "sppg-coblong",
-      nama: "SPPG Kecamatan Coblong",
-      alamat_kecamatan: "Jl. Ir. H. Juanda, Coblong",
+      nama: "SPPG Kecamatan Baleendah",
+      alamat_kecamatan: "Jl. Ir. H. Juanda, Baleendah",
       kota: "Bandung",
       logo_url: "/images/demo/sppg-coblong.svg",
       kontak_email: "coblong@sppg.local",
@@ -379,7 +379,7 @@ function createSeedDb(): LocalDb {
     {
       id: USER_SPPG,
       sppg_id: SPPG_1,
-      nama_lengkap: "Admin SPPG Coblong",
+      nama_lengkap: "Admin SPPG Baleendah",
       email: "sppg@coblong.local",
       password_hash: hashLocalPassword("SppgCoblong2026!"),
       role: "admin_sppg",
@@ -390,7 +390,7 @@ function createSeedDb(): LocalDb {
     {
       id: USER_DAPUR,
       sppg_id: SPPG_1,
-      nama_lengkap: "Tim Dapur Coblong",
+      nama_lengkap: "Tim Dapur Baleendah",
       email: "dapur@coblong.local",
       password_hash: hashLocalPassword("SppgCoblong2026!"),
       role: "admin_sppg",
@@ -545,7 +545,7 @@ function createSeedDb(): LocalDb {
       sppg_id: SPPG_1,
       judul: "Pemilihan Menu Makan Bergizi Pekan Depan",
       deskripsi:
-        "Pilih satu paket menu favorit yang akan diprioritaskan pada jadwal penyajian pekan depan di wilayah SPPG Kecamatan Coblong.",
+        "Pilih satu paket menu favorit yang akan diprioritaskan pada jadwal penyajian pekan depan di wilayah SPPG Kecamatan Baleendah.",
       slug_publik: "pilihan-menu-pekan-depan",
       waktu_mulai: iso(-48),
       waktu_selesai: iso(168),

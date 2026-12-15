@@ -144,14 +144,11 @@ export default function MasukPage() {
             type="button"
             disabled={presentationLoading}
             onClick={handlePresentation}
+            aria-label="Masuk presentasi"
             className="btn-interactive w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl border border-sky-200 bg-white text-sky-700 text-sm font-semibold hover:bg-sky-50 disabled:opacity-60"
           >
             <Presentation className="w-4 h-4" aria-hidden="true" />
-            <span>
-              {presentationLoading ? "Memproses..." : "Lewati Login"}
-            </span>
           </button>
-
         </div>
       </main>
     </div>

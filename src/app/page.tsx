@@ -108,7 +108,7 @@ export default function HomePage() {
                   <div className="flex items-center gap-2.5">
                     <span className="w-2.5 h-2.5 rounded-full bg-sky-200" aria-hidden="true" />
                     <span className="text-xs font-semibold tracking-wide">
-                      SPPG Kecamatan Coblong — Periode Pekan 1
+                      SPPG Kecamatan Baleendah — Periode Pekan 1
                     </span>
                   </div>
                   <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-white/20">

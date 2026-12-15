@@ -1,7 +1,6 @@
 import React from "react";
 import Link from "next/link";
 import {
-  Activity,
   Award,
   CheckCircle2,
   Clock,
@@ -107,9 +106,9 @@ export default async function DashboardPage() {
           })}
         </section>
 
-        <div className="grid lg:grid-cols-12 gap-6">
+        <div>
           {/* Menu Suara Terbanyak */}
-          <section className="lg:col-span-5 rounded-2xl border border-sky-200 bg-gradient-to-br from-sky-50 to-white p-6 space-y-4">
+          <section className="rounded-2xl border border-sky-200 bg-gradient-to-br from-sky-50 to-white p-6 space-y-4">
             <div className="flex items-center gap-2.5 text-sky-800">
               <Award className="w-5 h-5 text-sky-600" aria-hidden="true" />
               <h2 className="text-base font-bold">Menu dengan Suara Terbanyak</h2>
@@ -139,34 +138,6 @@ export default async function DashboardPage() {
                 Belum ada suara yang tercatat. Buat periode voting aktif dan bagikan tautan ke
                 penerima manfaat.
               </div>
-            )}
-          </section>
-
-          {/* Aktivitas Terbaru */}
-          <section className="lg:col-span-7 rounded-2xl border border-slate-200 bg-white p-6 space-y-4">
-            <div className="flex items-center gap-2.5">
-              <Activity className="w-5 h-5 text-sky-600" aria-hidden="true" />
-              <h2 className="text-base font-bold text-slate-900">Aktivitas Terbaru</h2>
-            </div>
-
-            {summary.aktivitas_terbaru.length === 0 ? (
-              <p className="text-sm text-slate-500">Belum ada aktivitas tercatat.</p>
-            ) : (
-              <ul className="divide-y divide-slate-100">
-                {summary.aktivitas_terbaru.map((log) => (
-                  <li key={log.id} className="py-3 flex items-center justify-between gap-4 text-sm">
-                    <div className="min-w-0">
-                      <p className="font-semibold text-slate-800 truncate">{log.aksi}</p>
-                      <p className="text-xs text-slate-500 truncate">
-                        Entitas: {log.entitas}
-                      </p>
-                    </div>
-                    <time className="font-mono-num text-xs text-slate-500 shrink-0">
-                      {new Date(log.created_at).toLocaleString("id-ID")}
-                    </time>
-                  </li>
-                ))}
-              </ul>
             )}
           </section>
         </div>
